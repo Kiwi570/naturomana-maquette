@@ -1,0 +1,13 @@
+Aperçu de / · dossier /home/claude/naturomana-maquette/_audit/apercu
+  ordinateur : intro 2.8 s, défilement 17.3 s, voile vers /troubles-digestifs · accueil-ordinateur.mp4 (2852 Ko)
+  telephone : intro 2.9 s, défilement 20 s, voile vers /troubles-digestifs · accueil-telephone.mp4 (1255 Ko)
+  planche.jpg (avec la vitrine en tête)
+  ordinateur : premier écran, 10 % bouge seul en 2 s, 1 % réagit à la souris
+  telephone : premier écran, 7 % bouge seul en 2 s : A REGARDER, rien ne bouge seul après l’intro (une petite boucle discrète tirée du métier est attendue)
+  ordinateur : le moment occupe 99 % de l’écran, scène de 3,3 écran(s), en place pendant le défilement, 28 % de l’écran change du début à la fin
+  téléphone : le moment occupe 90 % de l’écran, scène de 3 écran(s), en place pendant le défilement, 41 % de l’écran change du début à la fin
+  ordinateur : accueil de 11.7 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 22
+  telephone : accueil de 15 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 27
+  images-ordinateur.jpg, images-telephone.jpg (le film en mosaïque), vides.json, moment.json
+  Les trois questions du moment, à vérifier sur le film du TÉLÉPHONE : occupe-t-il l’écran ? est-ce le visiteur qui le fait avancer ? la phrase « Le visiteur voit ou essaie… Il comprend… Il peut ensuite… » est-elle vraie ?
+  À regarder soi-même avant de l’envoyer, à côté de la planche des favorites (_suivi/favoris.jpg) : l’accueil est-il à leur niveau, sans leur ressembler ?

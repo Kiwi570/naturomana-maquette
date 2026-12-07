@@ -1,0 +1,15 @@
+{
+  "nom": "Naturomana",
+  "adresse": "https://naturomana-maquette.vercel.app",
+  "siteActuel": "www.naturomana.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "troubles-digestifs", "alimentation", "cuisine-et-sejours", "rendez-vous"],
+  "actionEntete": { "page": "rendez-vous", "ancre": "reserver" },
+  "couleurs": { "fond": "#F3C55A", "texte": "#2C1230", "voile": "#2C1230", "theme": "#F3C55A" },
+  "formeVoile": "rideau",
+  "contact": { "telephone": "06 25 71 36 07", "telephoneLien": "+33625713607", "email": "peggy.vinay@naturomana.fr", "adresse": "Village de santé, 2A place du Caducée, 26300 Chatuzange-le-Goubet" },
+  "polices": ["/assets/polices/fraunces.woff2", "/assets/polices/figtree-400.woff2"],
+  "imagePartage": "peggy-1100.webp",
+  "curseur": false
+}

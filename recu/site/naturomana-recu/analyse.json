@@ -1,0 +1,5071 @@
+{
+  "dossier": "/Users/paul/Downloads/naturomana-recu",
+  "date": "2026-12-07T14:42:54.910Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "drapeau": "logo",
+      "largeur": 1412,
+      "hauteur": 822,
+      "ratio": "1.72",
+      "ratio_valeur": 1.718,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 286509,
+      "transparence": true,
+      "sujet": {
+        "x": 28.1,
+        "y": 18.5,
+        "l": 38.1,
+        "h": 64.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        51
+      ],
+      "cadrage_css": "45% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 33.4,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "naturomana",
+        "blocs": 1,
+        "surface": 16.4,
+        "details": [
+          {
+            "texte": "naturomana",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "084d4d4d4d314504",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "logo-clair-2.png",
+      "nom": "logo-clair-2",
+      "drapeau": "logo",
+      "largeur": 1136,
+      "hauteur": 377,
+      "ratio": "3:1",
+      "ratio_valeur": 3.013,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 49357,
+      "transparence": true,
+      "sujet": {
+        "x": 13.9,
+        "y": 0,
+        "l": 71,
+        "h": 31.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        24
+      ],
+      "cadrage_css": "52% 24%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 48.3,
+        "bruit": 0.13,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "OMNES · Éducateur de santé · Naturopathe",
+        "blocs": 3,
+        "surface": 29,
+        "details": [
+          {
+            "texte": "OMNES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Éducateur de santé",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Naturopathe",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "55405dcdc94b6250",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "evenements-venir.jpg",
+      "nom": "evenements-venir",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1462,
+      "ratio": "1.37",
+      "ratio_valeur": 1.368,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 485691,
+      "transparence": false,
+      "sujet": {
+        "x": 10,
+        "y": 0,
+        "l": 74.8,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        47
+      ],
+      "cadrage_css": "47% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 41.5,
+        "bruit": 1.45,
+        "compression": 1.11,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "cc9e963637173333",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "peggy-vinay.jpg",
+      "nom": "peggy-vinay",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 2029313,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 27.9,
+        "l": 23.5,
+        "h": 38.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        47
+      ],
+      "cadrage_css": "50% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 12.7,
+        "bruit": 1.16,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e8f0e8d8d2aad4f0",
+      "drapeaux": [
+        "autre",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "peggy-vinay-2.webp",
+      "nom": "peggy-vinay-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 24912,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 4.4,
+        "l": 20.6,
+        "h": 50,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        34,
+        36
+      ],
+      "cadrage_css": "34% 36%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 45.5,
+        "bruit": 0.42,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Bourne · Av. Franz Krach · (D102) · do Serres",
+        "blocs": 4,
+        "surface": 6.1,
+        "details": [
+          {
+            "texte": "Bourne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Franz Krach",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "(D102)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "do Serres",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4ea0e03cb4125494",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "peggy-vinay-3.webp",
+      "nom": "peggy-vinay-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 27848,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 8.8,
+        "l": 48.5,
+        "h": 57.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        33,
+        36
+      ],
+      "cadrage_css": "33% 36%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 45.6,
+        "bruit": 0.54,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Gratuite · D149 · (A49) · Rte Oliviers de Serres",
+        "blocs": 4,
+        "surface": 13.4,
+        "details": [
+          {
+            "texte": "Gratuite",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D149",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "(A49)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rte Oliviers de Serres",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "a02f72c44c3c91cc",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/droite"
+      ]
+    },
+    {
+      "fichier": "peggy-vinay-4.webp",
+      "nom": "peggy-vinay-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 38114,
+      "transparence": false,
+      "sujet": {
+        "x": 30.5,
+        "y": 49.5,
+        "l": 54.8,
+        "h": 42,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        60
+      ],
+      "cadrage_css": "44% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 55.5,
+        "bruit": 0.62,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Croustille · du Vercors · D532 · Rue du 19 Mars 7962 · Chez",
+        "blocs": 5,
+        "surface": 15.3,
+        "details": [
+          {
+            "texte": "Croustille",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du Vercors",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D532",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue du 19 Mars 7962",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Chez",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "d718bcbc60504865",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "peggy-vinay-5.webp",
+      "nom": "peggy-vinay-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 47156,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 25,
+        "l": 48.5,
+        "h": 45.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        69,
+        44
+      ],
+      "cadrage_css": "69% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 66.8,
+        "bruit": 0.89,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Av. Ch · Av. Antonin Vallon · L'Isère · RN 532 · Lili · D2532N · KFC ROMAN · PIZANCO · des Patriotes · inceh... · Villaverde Pizanç · Av. Georges Pompidou",
+        "blocs": 12,
+        "surface": 32.7,
+        "details": [
+          {
+            "texte": "Av. Ch",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Antonin Vallon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'Isère",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RN 532",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lili",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D2532N",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "KFC ROMAN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PIZANCO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "des Patriotes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "inceh...",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Villaverde Pizanç",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Georges Pompidou",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "7c86c1894c4226a2",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "staticmapservice.png",
+      "nom": "staticmapservice",
+      "drapeau": "autre",
+      "largeur": 487,
+      "hauteur": 282,
+      "ratio": "1.73",
+      "ratio_valeur": 1.727,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 33600,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 8.8,
+        "l": 23.5,
+        "h": 42.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        30
+      ],
+      "cadrage_css": "43% 30%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 80.4,
+        "bruit": 0.87,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "487 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "ns Moner · urne · RN 532 · -Lili Croustille · D2532N · KFC ROMANS · PIZANCON · Villaverde Pizançon · Av. Georges Pompidou · Ale du Vercor® · D532 · Rue du 19 Ma",
+        "blocs": 15,
+        "surface": 23.9,
+        "details": [
+          {
+            "texte": "ns Moner",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "urne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RN 532",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-Lili Croustille",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D2532N",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "KFC ROMANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PIZANCON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Villaverde Pizançon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Georges Pompidou",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ale du Vercor®",
+            "niveau": "marque"
+          },
+          {
+            "texte": "D532",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue du 19 Mars 7953.",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9696c62627946287",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "visio-consultation-suivi.jpg",
+      "nom": "visio-consultation-suivi",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1312,
+      "ratio": "3:2",
+      "ratio_valeur": 1.524,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 348142,
+      "transparence": false,
+      "sujet": {
+        "x": 30,
+        "y": 19.7,
+        "l": 35.8,
+        "h": 48.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        42
+      ],
+      "cadrage_css": "47% 42%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 20.9,
+        "bruit": 0.84,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e4989ccc4c4c0490",
+      "drapeaux": [
+        "autre",
+        "calme droite/bas/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "services.jpg",
+      "nom": "services",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 279950,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 16.7,
+        "l": 100,
+        "h": 83.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        56
+      ],
+      "cadrage_css": "51% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.83
+        }
+      ],
+      "qualite": {
+        "nettete": 16.9,
+        "bruit": 0.45,
+        "compression": 1.54,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f270b898f1e2cad0",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "cabinet-consultation-naturopathie.jpg",
+      "nom": "cabinet-consultation-naturopathie",
+      "drapeau": "lieu",
+      "largeur": 1428,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.714,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 800904,
+      "transparence": false,
+      "sujet": {
+        "x": 2.5,
+        "y": 64.5,
+        "l": 94.2,
+        "h": 29.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        72
+      ],
+      "cadrage_css": "50% 72%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 61.8,
+        "bruit": 1.65,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "17666faf070f4647",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "colorful-drip-cake-edited.png",
+      "nom": "colorful-drip-cake-edited",
+      "drapeau": "autre",
+      "largeur": 835,
+      "hauteur": 1000,
+      "ratio": "0.84",
+      "ratio_valeur": 0.835,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 628631,
+      "transparence": true,
+      "sujet": {
+        "x": 27.1,
+        "y": 7.6,
+        "l": 45.1,
+        "h": 84.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "bas",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 15.4,
+        "bruit": 0.37,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "835 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f4cc8c9cb8b8d8f0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "jeune-intermittent.jpg",
+      "nom": "jeune-intermittent",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 97108,
+      "transparence": false,
+      "sujet": {
+        "x": 27.4,
+        "y": 19.6,
+        "l": 42.3,
+        "h": 57.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        49
+      ],
+      "cadrage_css": "46% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.89,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "haut",
+          "score": 0.84,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.82,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.81,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 11.5,
+        "bruit": 0.33,
+        "compression": 1.35,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0412303466661820",
+      "drapeaux": [
+        "plat",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "coherence-cardiaque-respiration-anti.png",
+      "nom": "coherence-cardiaque-respiration-anti",
+      "drapeau": "plat",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 476387,
+      "transparence": true,
+      "sujet": {
+        "x": 34.9,
+        "y": 3.1,
+        "l": 29.9,
+        "h": 65.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        }
+      ],
+      "qualite": {
+        "nettete": 70.9,
+        "bruit": 0.12,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "naturomana · COHÉRENCE CARDIAQUE · 3.6.5 · 3 fois par jour · » 6 respirations par minute · 5 minutes durant · douleur · hypertension · DHEA · vieillissement · c",
+        "blocs": 35,
+        "surface": 19,
+        "details": [
+          {
+            "texte": "naturomana",
+            "niveau": "marque"
+          },
+          {
+            "texte": "COHÉRENCE CARDIAQUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "3.6.5",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "3 fois par jour",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "» 6 respirations par minute",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "5 minutes durant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "douleur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "hypertension",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DHEA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vieillissement",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "cortisol",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "stress",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "173ba5954d4d7565",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "pourquoi-consulter.png",
+      "nom": "pourquoi-consulter",
+      "drapeau": "plat",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 839773,
+      "transparence": true,
+      "sujet": {
+        "x": 13.3,
+        "y": 0,
+        "l": 72.4,
+        "h": 88.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        32
+      ],
+      "cadrage_css": "42% 32%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 97.2,
+        "bruit": 0.16,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POURQUOI CONSULTER ? · Rééquilibrage alimentaire · Troubles fonctionnels intestinaux chroniques · Stress chronique / angoisses · Soutien à la dépression, au bur",
+        "blocs": 26,
+        "surface": 21,
+        "details": [
+          {
+            "texte": "POURQUOI CONSULTER ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rééquilibrage alimentaire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Troubles fonctionnels intestinaux chroniques",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Stress chronique / angoisses",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Soutien à la dépression, au burn out",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Accompagnement aux états de fatigue chronique",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Soutien aux maladies chroniques, douloureuses et inflammatoires",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Troubles du sommeil",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Amélioration des états d'hyperactivité, TDAH",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Perte de vitalité liée à l'âge : ménopause, andropause, fatigue",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "physique et mentale",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Troubles féminins : SPM",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3b3c3f352c2f2c6d",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "meditation-equilibre-emotionnel.jpg",
+      "nom": "meditation-equilibre-emotionnel",
+      "drapeau": "plat",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 267810,
+      "transparence": false,
+      "sujet": {
+        "x": 10.5,
+        "y": 51.6,
+        "l": 21.2,
+        "h": 46.9,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        17,
+        65
+      ],
+      "cadrage_css": "17% 65%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 55.5,
+        "bruit": 0.78,
+        "compression": 0.91,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Epaules · des · pres · oreilles · sans contracter · les muscles du · cou · les · yeux · sont fermés · •ermetur · e du cou · les bras sont croisés · sur la poitr",
+        "blocs": 53,
+        "surface": 22.1,
+        "details": [
+          {
+            "texte": "Epaules",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "des",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pres",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "oreilles",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "sans contracter",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "les muscles du",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "cou",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "les",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "yeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "sont fermés",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "•ermetur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "e du cou",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "121a1b336744c585",
+      "drapeaux": [
+        "plat",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "meditation-stress.jpg",
+      "nom": "meditation-stress",
+      "drapeau": "plat",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 265890,
+      "transparence": false,
+      "sujet": {
+        "x": 13.6,
+        "y": 0.7,
+        "l": 31.9,
+        "h": 48.4,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        25,
+        27
+      ],
+      "cadrage_css": "25% 27%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 60.9,
+        "bruit": 0.78,
+        "compression": 1.09,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Je bloque la narine · droite avec mon pouce · droit, les autres doigts · son des vertes · J'exerce une fermeture du cou = · Djalandhar bandha, en etirant ma · c",
+        "blocs": 54,
+        "surface": 25.5,
+        "details": [
+          {
+            "texte": "Je bloque la narine",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "droite avec mon pouce",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "droit, les autres doigts",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "son des vertes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "J'exerce une fermeture du cou =",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Djalandhar bandha, en etirant ma",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "colonne, je bombe le haut de ma",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "poitrine et le sternum,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "J'étire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "doucement l'arrière du cou en",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "reculant le menton. Les muscles",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "au cou el de la gorge restent",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2465e7c5a725e5c5",
+      "drapeaux": [
+        "plat",
+        "2 visages",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "legumes-lactogermentes-2.jpg",
+      "nom": "legumes-lactogermentes-2",
+      "drapeau": "plat",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 343766,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 2.9,
+        "l": 66.2,
+        "h": 69.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        31
+      ],
+      "cadrage_css": "55% 31%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 88.1,
+        "bruit": 0.97,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Naturo Mana · LEGUMES LACTOFERMENTÉS · Matériel et Ingrédients · Ibocal ébouillanté avec joint · 30 g de sel / 1 | d'eau de source = saumure · bâtonnets de légu",
+        "blocs": 26,
+        "surface": 23.5,
+        "details": [
+          {
+            "texte": "Naturo Mana",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LEGUMES LACTOFERMENTÉS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Matériel et Ingrédients",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ibocal ébouillanté avec joint",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "30 g de sel / 1 | d'eau de source = saumure",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bâtonnets de légumes ou légumes râpés",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "des aromates",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "huile d'olive facultatit",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Recette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "laver, frotter ou éplucher les légumes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "faire des morceaux/bâtonnets ou râper",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• les mettre bien serrés dans le bocal et tasser",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "dbdbdbdb7373f3b3",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "kefir-fruits.jpg",
+      "nom": "kefir-fruits",
+      "drapeau": "plat",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 287403,
+      "transparence": false,
+      "sujet": {
+        "x": 11.8,
+        "y": 4.4,
+        "l": 72.1,
+        "h": 73.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        40
+      ],
+      "cadrage_css": "55% 40%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        }
+      ],
+      "qualite": {
+        "nettete": 61.2,
+        "bruit": 0.76,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "KEFIR DE FRUITS · 20g de grains de kéfir · 20 g de sucre · 1L d'eau minérale ou aérée de la veille pour enlever le · chlore · 1 figue 1-2 tranches de citrons · ",
+        "blocs": 18,
+        "surface": 12.1,
+        "details": [
+          {
+            "texte": "KEFIR DE FRUITS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "20g de grains de kéfir",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "20 g de sucre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1L d'eau minérale ou aérée de la veille pour enlever le",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "chlore",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1 figue 1-2 tranches de citrons",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Laisser 24 à 72h max en anaérobie et à l'air ambiant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Filtrer la F1",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Mettre la F1 dans une bouteille et rajouter, selon les",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "envies, les fruits et plantes aromatiques de votre choix",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fermer la bouteille Laisser 24h et + au réfrigérateur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Attention: si on laisse trop longtemps, il faudra être",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "7a7a7a7b599b3b7c",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "lait-or.jpg",
+      "nom": "lait-or",
+      "drapeau": "plat",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 303645,
+      "transparence": false,
+      "sujet": {
+        "x": 19.1,
+        "y": 4.4,
+        "l": 64.7,
+        "h": 67.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        37
+      ],
+      "cadrage_css": "56% 37%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 54.1,
+        "bruit": 0.87,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "LAIT D'OR · Ingrédients recette 1 · curcuma frais ou en poudre (3/4) · gingembre frais ou en poudre (1/4) · poivre noir 1/2 cc · Garder le mélange au frais 40 j",
+        "blocs": 18,
+        "surface": 12.2,
+        "details": [
+          {
+            "texte": "LAIT D'OR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ingrédients recette 1",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "curcuma frais ou en poudre (3/4)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "gingembre frais ou en poudre (1/4)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "poivre noir 1/2 cc",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Garder le mélange au frais 40 jours",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ingrédients recette 2",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "lait végétal d'amande",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "huile d'olive vierge, d'amande crue ou de coco",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "miel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Recette 1",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Passer à l'extracteur de jus, les rizomes de curcuma et de",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "d483c36323e3f3d1",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "soupe-crue-soir.jpg",
+      "nom": "soupe-crue-soir",
+      "drapeau": "plat",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 280911,
+      "transparence": false,
+      "sujet": {
+        "x": 19.1,
+        "y": 8.8,
+        "l": 60.3,
+        "h": 50,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        33
+      ],
+      "cadrage_css": "52% 33%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 42.4,
+        "bruit": 0.81,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "PETITE SOUPE DU SOIR, · BONSOIR! · Ingrédients · • I grosse courgette · 1 à 2 carottes · 1 oignon · 1 ail fermenté ou l ail trais sans le germe · • 1 cc de miso",
+        "blocs": 20,
+        "surface": 17.7,
+        "details": [
+          {
+            "texte": "PETITE SOUPE DU SOIR,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BONSOIR!",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ingrédients",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• I grosse courgette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1 à 2 carottes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1 oignon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1 ail fermenté ou l ail trais sans le germe",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 1 cc de miso",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 1 cc de purée d'amandes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 1 bouillon de légumes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "50 ml d'eau de source chaude",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Coriandre, menthe ou basilic",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "db7b7b3fbbdbdb3b",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "choco-poire-vapeur.jpg",
+      "nom": "choco-poire-vapeur",
+      "drapeau": "plat",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 287090,
+      "transparence": false,
+      "sujet": {
+        "x": 22.1,
+        "y": 7.4,
+        "l": 58.8,
+        "h": 30.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        23
+      ],
+      "cadrage_css": "54% 23%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 66.4,
+        "bruit": 0.82,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "CHO · -POIRE VAPEUR · Ingrédients pour 4 petits gâteaux · • 1 à 2 poires mûres · 140 g de chocolat noir 55% cacao · 3 oeufs · 30 g de sucre complet ou de fleur ",
+        "blocs": 24,
+        "surface": 19.8,
+        "details": [
+          {
+            "texte": "CHO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-POIRE VAPEUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ingrédients pour 4 petits gâteaux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 1 à 2 poires mûres",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "140 g de chocolat noir 55% cacao",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "3 oeufs",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "30 g de sucre complet ou de fleur de coco",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "50 g de beurre végé ou ghee",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 20 g d'arrow-roots",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 1 pincée de sel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 1 pincée de bicarbonate",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• vanille",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9bb3373763e7e773",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "guacamole.jpg",
+      "nom": "guacamole",
+      "drapeau": "plat",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 314460,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 7.2,
+        "l": 95.2,
+        "h": 77.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        36
+      ],
+      "cadrage_css": "57% 36%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 66.3,
+        "bruit": 0.97,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Apéro · GUACAMOLE · Ingrédients · • 1 à 2 avocats mûrs · • I petite tomate mure · • un petit oignon · • 1/2 piment Jalapeño ou 1/4 cc de piment en · poudre · • ",
+        "blocs": 20,
+        "surface": 17.9,
+        "details": [
+          {
+            "texte": "Apéro",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GUACAMOLE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ingrédients",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 1 à 2 avocats mûrs",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• I petite tomate mure",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• un petit oignon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 1/2 piment Jalapeño ou 1/4 cc de piment en",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "poudre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 1/4 de cc de sel gris et poivre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Recette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• couper en tout petits morceaux la tomate",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "et l'oignon",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3b3b9b5bdbdbdbdb",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "meditation-antar-naad-mudra.jpg",
+      "nom": "meditation-antar-naad-mudra",
+      "drapeau": "plat",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 356249,
+      "transparence": false,
+      "sujet": {
+        "x": 58.9,
+        "y": 8.4,
+        "l": 26.4,
+        "h": 45,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        70,
+        21
+      ],
+      "cadrage_css": "70% 21%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 95.1,
+        "bruit": 0.88,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "ANTAR NAAD MUDRA · POUR LES JOURS · PLEINE LUNE · Position · - assis jambes croisées, ressentez votre assise · - la colonne est étirée, ressentez votre vertical",
+        "blocs": 37,
+        "surface": 27.5,
+        "details": [
+          {
+            "texte": "ANTAR NAAD MUDRA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POUR LES JOURS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PLEINE LUNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Position",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- assis jambes croisées, ressentez votre assise",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- la colonne est étirée, ressentez votre verticalité",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- fermeture du cou (Djalandhar Band) : nuque alignée sur la",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "colonne, le menton légèrement rentré",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Joignez les mais en posture de prière devant le nombril. Sur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SA RE SA SA, montez les mains devant le torse, en les",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "tenant à environ 10-15 cm du corps. Lorsque vous passez",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "devant le chakra du ouvrez coeur, ouvrez progressivement",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9a9a9e7e3cbd9b9a",
+      "drapeaux": [
+        "plat",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "dessert-amande-vanille.png",
+      "nom": "dessert-amande-vanille",
+      "drapeau": "plat",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 2487984,
+      "transparence": true,
+      "sujet": {
+        "x": 4.4,
+        "y": 10.3,
+        "l": 80.9,
+        "h": 70.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        43
+      ],
+      "cadrage_css": "50% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 47,
+        "bruit": 1.05,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "DESSERT AMANDE- · VANILLE · Ingrédients pour 2 personnes · 3-4 dattes Medjool ou pâte de dattes · une grosse poignée d'amandes trempées · de la veille · • lait ",
+        "blocs": 15,
+        "surface": 15.9,
+        "details": [
+          {
+            "texte": "DESSERT AMANDE-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VANILLE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ingrédients pour 2 personnes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "3-4 dattes Medjool ou pâte de dattes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "une grosse poignée d'amandes trempées",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de la veille",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• lait d'amande",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• une gousse de vanille",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Recette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Dans un blender puissant, mixer les",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ingrédients, le tour est joué ! Placer au",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "frais et rajouter des feuilles de menthe,",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "232423a7c3916764",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "canneles-mousse-verveine-petit.png",
+      "nom": "canneles-mousse-verveine-petit",
+      "drapeau": "plat",
+      "largeur": 998,
+      "hauteur": 1210,
+      "ratio": "0.82",
+      "ratio_valeur": 0.825,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2271520,
+      "transparence": true,
+      "sujet": {
+        "x": 0.1,
+        "y": 11.4,
+        "l": 91.2,
+        "h": 57.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        39
+      ],
+      "cadrage_css": "46% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 41,
+        "bruit": 1.36,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "143363488c87560f",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "art-mastication-raisons-astuces.png",
+      "nom": "art-mastication-raisons-astuces",
+      "drapeau": "plat",
+      "largeur": 994,
+      "hauteur": 1154,
+      "ratio": "0.86",
+      "ratio_valeur": 0.861,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 878582,
+      "transparence": true,
+      "sujet": {
+        "x": 39.7,
+        "y": 14.7,
+        "l": 19.1,
+        "h": 47.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        41
+      ],
+      "cadrage_css": "50% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 28,
+        "bruit": 0.35,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "La mastication · Réduit gaz, ballonnements, éructations · Permet une meilleure · assimilation des nutriments · Améliore la digestion = · meillere hygiène digest",
+        "blocs": 24,
+        "surface": 16.5,
+        "details": [
+          {
+            "texte": "La mastication",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Réduit gaz, ballonnements, éructations",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Permet une meilleure",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "assimilation des nutriments",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Améliore la digestion =",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "meillere hygiène digestive",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Digestion des",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "amidons/glucides",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "grâce à l'amylase",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "salivaire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Permet de ne pas",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "sur-solliciter les",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8686ab0f0f2f9f96",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "pastilles-lave-vaisselle.png",
+      "nom": "pastilles-lave-vaisselle",
+      "drapeau": "plat",
+      "largeur": 902,
+      "hauteur": 1250,
+      "ratio": "0.72",
+      "ratio_valeur": 0.722,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1419641,
+      "transparence": true,
+      "sujet": {
+        "x": 16.8,
+        "y": 14,
+        "l": 67.9,
+        "h": 85.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        39
+      ],
+      "cadrage_css": "42% 39%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 95.7,
+        "bruit": 0.64,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Pastilles de lave-vaisselle · Temps de préparation 10 m n + 3h à 12 h de séchage · Ingrédients pour 16 pastilles · 75 g d'acide citrique (6 CS) - anticalcaire e",
+        "blocs": 21,
+        "surface": 27.7,
+        "details": [
+          {
+            "texte": "Pastilles de lave-vaisselle",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Temps de préparation 10 m n + 3h à 12 h de séchage",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ingrédients pour 16 pastilles",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "75 g d'acide citrique (6 CS) - anticalcaire et dégraissant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "75 g de cristaux de soude - nettoyant et désinfectant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "75 g de bicarbonate de soude - adoucissant, neutralise",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "les odeurs, nettoyant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Eau",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Matériel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1 saladier - 1 balance de cuisine ou 1 cuiller à soupe - 1",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bac à glaçons - 1 vaporisateur - une spatule en bois - 1",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "petite cuiller - éventuellement des gants",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e4e78bcb0323030d",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "zoom-ortie.png",
+      "nom": "zoom-ortie",
+      "drapeau": "plat",
+      "largeur": 870,
+      "hauteur": 1216,
+      "ratio": "0.72",
+      "ratio_valeur": 0.715,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2615561,
+      "transparence": true,
+      "sujet": {
+        "x": 2,
+        "y": 17.1,
+        "l": 96.1,
+        "h": 68.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        47
+      ],
+      "cadrage_css": "50% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        }
+      ],
+      "qualite": {
+        "nettete": 45.7,
+        "bruit": 2.46,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "12e0820b0386c403",
+      "drapeaux": [
+        "plat"
+      ]
+    },
+    {
+      "fichier": "alimentation-hypotoxique-kesako.jpg",
+      "nom": "alimentation-hypotoxique-kesako",
+      "drapeau": "plat",
+      "largeur": 537,
+      "hauteur": 720,
+      "ratio": "3:4",
+      "ratio_valeur": 0.746,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 45111,
+      "transparence": false,
+      "sujet": {
+        "x": 3.5,
+        "y": 0.4,
+        "l": 91.8,
+        "h": 85,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        44
+      ],
+      "cadrage_css": "45% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 49.7,
+        "bruit": 0.7,
+        "compression": 1.18,
+        "faible": true,
+        "raisons": [
+          "537 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Docteur Jean SEIGNALET · Préface du Professeur · Henri JoYEUX · L'ALIMENTATION · ou la troisième · médecine · 5ême édition · refondue et augmentée · collection ",
+        "blocs": 11,
+        "surface": 24.4,
+        "details": [
+          {
+            "texte": "Docteur Jean SEIGNALET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Préface du Professeur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Henri JoYEUX",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'ALIMENTATION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ou la troisième",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "médecine",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "5ême édition",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "refondue et augmentée",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "collection",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ECOLOGIE HUMAINE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "François-Xavier de Guibert",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "cfdd979fef8dcd9d",
+      "drapeaux": [
+        "plat",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "tirawmisu.jpg",
+      "nom": "tirawmisu",
+      "drapeau": "plat",
+      "largeur": 720,
+      "hauteur": 511,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 66246,
+      "transparence": false,
+      "sujet": {
+        "x": 48.6,
+        "y": 2.5,
+        "l": 50.2,
+        "h": 91.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        72,
+        37
+      ],
+      "cadrage_css": "72% 37%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 92.4,
+        "bruit": 1.2,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "720 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "TIRAMISU · Recette succulente du livre de recettes Crudessence. · Plaisir des yeux, plaisir des sens · *Etre heureux c'est apprendre à choisir. Non · seulement ",
+        "blocs": 19,
+        "surface": 17.9,
+        "details": [
+          {
+            "texte": "TIRAMISU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Recette succulente du livre de recettes Crudessence.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Plaisir des yeux, plaisir des sens",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "*Etre heureux c'est apprendre à choisir. Non",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "seulement les plaisirs appropriés, mais aussi sa voie,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "son métier, sa manière de vivre et d'aimer. Choisir ses",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "loisirs, ses amis, les valeurs sur lesquelles fonder sa",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vie. Bien vivre, c'est apprendre à ne pas répondre à",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "toutes les sollicitations, à hiérarchiser ses priorités.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'exercice de la raison permet une mise en cohérence",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de notre vie en fonction des valeurs et des buts que",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nous poursuivons. Nous choisissons de satisfaire tel ou",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e36434a426266464",
+      "drapeaux": [
+        "plat",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "microbiote-intestinal.png",
+      "nom": "microbiote-intestinal",
+      "drapeau": "plat",
+      "largeur": 470,
+      "hauteur": 604,
+      "ratio": "0.78",
+      "ratio_valeur": 0.778,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 359935,
+      "transparence": true,
+      "sujet": {
+        "x": 0.2,
+        "y": 1.2,
+        "l": 78.7,
+        "h": 92.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        47
+      ],
+      "cadrage_css": "41% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.92
+        }
+      ],
+      "qualite": {
+        "nettete": 35.3,
+        "bruit": 0.68,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "470 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "4e06276757161999",
+      "drapeaux": [
+        "plat",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "legumes-lectofermentes-1.png",
+      "nom": "legumes-lectofermentes-1",
+      "drapeau": "plat",
+      "largeur": 460,
+      "hauteur": 344,
+      "ratio": "4:3",
+      "ratio_valeur": 1.337,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 321584,
+      "transparence": true,
+      "sujet": {
+        "x": 22.1,
+        "y": 20.6,
+        "l": 58.8,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        38
+      ],
+      "cadrage_css": "52% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 26.8,
+        "bruit": 0.63,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "460 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f1f23373f3b33371",
+      "drapeaux": [
+        "plat",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "buddha.jpg",
+      "nom": "buddha",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 221893,
+      "transparence": false,
+      "sujet": {
+        "x": 24.9,
+        "y": 3.9,
+        "l": 51.3,
+        "h": 82.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        51,
+        48
+      ],
+      "cadrage_css": "51% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 13.7,
+        "bruit": 0.6,
+        "compression": 1.39,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3333b1b1b370cce8",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "add-title.jpg",
+      "nom": "add-title",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 409892,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 35.3,
+        "l": 22.1,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        50
+      ],
+      "cadrage_css": "48% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 16,
+        "bruit": 0.92,
+        "compression": 1.42,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "ffffffef1f5dff3e",
+      "drapeaux": [
+        "autre",
+        "calme haut/droite"
+      ]
+    },
+    {
+      "fichier": "add-title-2.jpg",
+      "nom": "add-title-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1330,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 96942,
+      "transparence": false,
+      "sujet": {
+        "x": 12,
+        "y": 11.1,
+        "l": 44.4,
+        "h": 56.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        39
+      ],
+      "cadrage_css": "40% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.9,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 7.8,
+        "bruit": 0.22,
+        "compression": 1.6,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "9022341b1b4bab80",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme bas/droite/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "add-title-3.jpg",
+      "nom": "add-title-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1310,
+      "ratio": "3:2",
+      "ratio_valeur": 1.527,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 138785,
+      "transparence": false,
+      "sujet": {
+        "x": 38,
+        "y": 20.7,
+        "l": 27.1,
+        "h": 54.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        52,
+        44
+      ],
+      "cadrage_css": "52% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 10.2,
+        "bruit": 0.25,
+        "compression": 1.46,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f0f0f8e4ccccd6fe",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme haut/droite"
+      ]
+    },
+    {
+      "fichier": "add-title-4.jpg",
+      "nom": "add-title-4",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1297,
+      "ratio": "1.54",
+      "ratio_valeur": 1.542,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 245785,
+      "transparence": false,
+      "sujet": {
+        "x": 34.7,
+        "y": 28,
+        "l": 65.3,
+        "h": 70.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        56
+      ],
+      "cadrage_css": "59% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 21.8,
+        "bruit": 0.39,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "cc6c6aabadaa68d4",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "avril-2021-stage-se.jpg",
+      "nom": "avril-2021-stage-se",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 332298,
+      "transparence": false,
+      "sujet": {
+        "x": 51.7,
+        "y": 83.5,
+        "l": 10.3,
+        "h": 16.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        57,
+        92
+      ],
+      "cadrage_css": "57% 92%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 69.1,
+        "bruit": 0.68,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "SE RECONNECTER · AU VIVANT · S'initier à l'alimentation vivante, co-CRUsiner + jus · Jeûne intermittent pour retrouver l'énergie · Marcher pour activer les flui",
+        "blocs": 24,
+        "surface": 17.7,
+        "details": [
+          {
+            "texte": "SE RECONNECTER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AU VIVANT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "S'initier à l'alimentation vivante, co-CRUsiner + jus",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Jeûne intermittent pour retrouver l'énergie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Marcher pour activer les fluides",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pratiquer le yoga kundalini, harmoniser nos corps",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pratiquer la respiration détoxifiante et la détente",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pratiquer le brossage à sec et le sauna pour une peau",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "resplendissante",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "E-book de recettes gratuit",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Du 3 avril 2021, 10h au 5 avril 16h",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Tél. : 0625713607",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f3e3fb3ebbdb3dbd",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "sejours-vitalite-jeunes-monodietes.png",
+      "nom": "sejours-vitalite-jeunes-monodietes",
+      "drapeau": "autre",
+      "largeur": 1534,
+      "hauteur": 1278,
+      "ratio": "1.2",
+      "ratio_valeur": 1.2,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 3566492,
+      "transparence": true,
+      "sujet": {
+        "x": 14.7,
+        "y": 44.1,
+        "l": 69.1,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        57
+      ],
+      "cadrage_css": "50% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 43.4,
+        "bruit": 0.85,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0766cccb035d5593",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "mai-2021-jeune-yoga.png",
+      "nom": "mai-2021-jeune-yoga",
+      "drapeau": "autre",
+      "largeur": 752,
+      "hauteur": 1064,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 940901,
+      "transparence": true,
+      "sujet": {
+        "x": 9.4,
+        "y": 72.6,
+        "l": 82.2,
+        "h": 22.5,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        51,
+        82
+      ],
+      "cadrage_css": "51% 82%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 66.9,
+        "bruit": 1.14,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "752 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "TRANSFORMER SON LIEN AUX 5 SENS · JEÛNE, YOGA KUNDALINI, · BALADES · 375*€ -La Fontaine, Barret sur Méouge (05) · Du 12 au 19 mai 2021 · *hors hébergement · Ins",
+        "blocs": 23,
+        "surface": 17.3,
+        "details": [
+          {
+            "texte": "TRANSFORMER SON LIEN AUX 5 SENS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "JEÛNE, YOGA KUNDALINI,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BALADES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "375*€ -La Fontaine, Barret sur Méouge (05)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Du 12 au 19 mai 2021",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "*hors hébergement",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Inscription sur helloasso via https://3ho-lafontaine.fr - Renseignements lafontaine.en.jeune@gmail.com",
+            "niveau": "document"
+          },
+          {
+            "texte": "Peggy, Agia Sangeet Kaur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Naturopathe, professeur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de kundalini yoga,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "massages ayurvédiques",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "06 25 71 36 07",
+            "niveau": "document"
+          }
+        ]
+      },
+      "empreinte": "550f93e3774f6969",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "janvier-2019.jpg",
+      "nom": "janvier-2019",
+      "drapeau": "autre",
+      "largeur": 720,
+      "hauteur": 720,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 76056,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 16.6,
+        "l": 91.8,
+        "h": 71.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        44
+      ],
+      "cadrage_css": "52% 44%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 70,
+        "bruit": 0.78,
+        "compression": 1.11,
+        "faible": true,
+        "raisons": [
+          "720 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Baaster vatre vitalité et réveiller votre feu · intérieur : Kryia et méditation - mardi 14 · janwier à 19h à Chatuzange le Gaubet · prix · libre · Peggy Vinay, ",
+        "blocs": 7,
+        "surface": 17,
+        "details": [
+          {
+            "texte": "Baaster vatre vitalité et réveiller votre feu",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "intérieur : Kryia et méditation - mardi 14",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "janwier à 19h à Chatuzange le Gaubet",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "prix",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "libre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Peggy Vinay, enseignante de Kundalini yoga",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Naturapathe - RSVP tél. : 06 25 71 36 07",
+            "niveau": "document"
+          }
+        ]
+      },
+      "empreinte": "13e466eae6e4e4ef",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "sejours-vitalite-jeunes-monodietes-2.jpg",
+      "nom": "sejours-vitalite-jeunes-monodietes-2",
+      "drapeau": "autre",
+      "largeur": 509,
+      "hauteur": 720,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 66713,
+      "transparence": false,
+      "sujet": {
+        "x": 16.2,
+        "y": 11.8,
+        "l": 67.6,
+        "h": 47.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        34
+      ],
+      "cadrage_css": "46% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 70.6,
+        "bruit": 1.02,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "509 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "ELIMINER POUR ILLUMINER · A partir de · 325€* · JEÛNE OU MONODIÈTE · KUNDALINI YOGA · RANDONNÉES · DU 15 AOÛT AU 22 AOÛT 2020 · LA FONTAINE, BARRET SUR MÉOUGE (",
+        "blocs": 25,
+        "surface": 28.7,
+        "details": [
+          {
+            "texte": "ELIMINER POUR ILLUMINER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A partir de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "325€*",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "JEÛNE OU MONODIÈTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "KUNDALINI YOGA",
+            "niveau": "marque"
+          },
+          {
+            "texte": "RANDONNÉES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DU 15 AOÛT AU 22 AOÛT 2020",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LA FONTAINE, BARRET SUR MÉOUGE (05)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "KUNDALINI YOGA",
+            "niveau": "marque"
+          },
+          {
+            "texte": "BAIN DE GONG",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "INITIATION AU KARAM KRYIA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RANDONNÉES AU COEUR D'UN ECRIN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "cd6d32c74d6d653f",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "octobre-2020.jpg",
+      "nom": "octobre-2020",
+      "drapeau": "autre",
+      "largeur": 509,
+      "hauteur": 720,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 68886,
+      "transparence": false,
+      "sujet": {
+        "x": 9.9,
+        "y": 11.7,
+        "l": 86.3,
+        "h": 68,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        52
+      ],
+      "cadrage_css": "50% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 68.2,
+        "bruit": 1.11,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "509 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "STAGE AU COEUR DU VERCORS · L'ART DE BOOSTER SA · VITALITÉ · 345€* · 3 jours complets en immersion · Du vendredi 30/10, 9h au Dimanche 1er/11, 17h · Kundalini y",
+        "blocs": 9,
+        "surface": 15.5,
+        "details": [
+          {
+            "texte": "STAGE AU COEUR DU VERCORS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'ART DE BOOSTER SA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VITALITÉ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "345€*",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "3 jours complets en immersion",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Du vendredi 30/10, 9h au Dimanche 1er/11, 17h",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Kundalini yoga - CRUsine : alimentation",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vivante - jeûne intermittent et randonnées",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Prends soin de ton corps pour que ton âme ait envie d'y rester",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "5597b7131b052945",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "sejours-vitalite-jeunes-monodietes-3.jpg",
+      "nom": "sejours-vitalite-jeunes-monodietes-3",
+      "drapeau": "autre",
+      "largeur": 509,
+      "hauteur": 720,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 52801,
+      "transparence": false,
+      "sujet": {
+        "x": 36.1,
+        "y": 3.4,
+        "l": 44,
+        "h": 82.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        47
+      ],
+      "cadrage_css": "55% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 102.5,
+        "bruit": 0.76,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "509 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "KUNDALINI YOGA · 11 février : Booster votre immunité · 25 février: Résistance aux maladies · 10 mars: Poumons neufs et circulation · 24 mars : Libérez-vous de l",
+        "blocs": 12,
+        "surface": 14.7,
+        "details": [
+          {
+            "texte": "KUNDALINI YOGA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "11 février : Booster votre immunité",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "25 février: Résistance aux maladies",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "10 mars: Poumons neufs et circulation",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "24 mars : Libérez-vous de la colère",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "7 avril : Surrénales et reins",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Mardi 18h45 à 20h - Espace DO MANA, 13",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "place Maurice Faure à ROMANS SUR ISÈRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Réservation 06 25 71 36 07",
+            "niveau": "document"
+          },
+          {
+            "texte": "8 € la séance - 35 € les 5 séances",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Peggy VINAY, enseignante de kundalini yoga et naturopathe",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fb : Naturo Mana - n° siret : 825 115 595 000 19",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "57743d1217178ee8",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "mars-2021.jpg",
+      "nom": "mars-2021",
+      "drapeau": "autre",
+      "largeur": 509,
+      "hauteur": 720,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 74402,
+      "transparence": false,
+      "sujet": {
+        "x": 1.1,
+        "y": 6.5,
+        "l": 91.2,
+        "h": 77.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        46
+      ],
+      "cadrage_css": "49% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 71.4,
+        "bruit": 1.26,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "509 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "STAGE AU COEUR DU VERCORS · L'ART DE BOOSTER SA · VITALITÉ · 335€* · 3 jours complets en immersion · Du vendredi 19 mars, 9h au Dimanche 21 mars, 17h · Kundalin",
+        "blocs": 9,
+        "surface": 15.5,
+        "details": [
+          {
+            "texte": "STAGE AU COEUR DU VERCORS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'ART DE BOOSTER SA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VITALITÉ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "335€*",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "3 jours complets en immersion",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Du vendredi 19 mars, 9h au Dimanche 21 mars, 17h",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Kundalini yoga - CRUsine : alimentation",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vivante - jeûne intermittent et randonnées",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Prends soin de ton corps pour que ton âme ait envie d'y rester",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1f6413190d056945",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "atelier-dec-2019.jpg",
+      "nom": "atelier-dec-2019",
+      "drapeau": "lieu",
+      "largeur": 509,
+      "hauteur": 720,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 76067,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 15.2,
+        "l": 94.5,
+        "h": 65.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        42
+      ],
+      "cadrage_css": "43% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 85.1,
+        "bruit": 1.23,
+        "compression": 1.12,
+        "faible": true,
+        "raisons": [
+          "509 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "ATELIER · ENERGY BALLS · SAMEDI 14/12 · Repartez avec votre création, · véritable concentré d'énergie, et · profitez des conseils nutritionnels · PEGGY VINAY - ",
+        "blocs": 12,
+        "surface": 37,
+        "details": [
+          {
+            "texte": "ATELIER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ENERGY BALLS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SAMEDI 14/12",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Repartez avec votre création,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "véritable concentré d'énergie, et",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "profitez des conseils nutritionnels",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PEGGY VINAY - NATUROPATHE- EDUCATEUR DE SANTÉ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TÉL. : 06 25 71 36 07 - Facebook: NATURO MANA",
+            "niveau": "document"
+          },
+          {
+            "texte": "RESERVATION OBLIGATOIRE DANS VOTRE MAGASIN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "OU PAR TÉL. - 8 PERSONNES MAX.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "les Comptoirs de la bio -",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Groupement de magasins indépendants",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0d6ff29a445404c5",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "avril-2020.jpg",
+      "nom": "avril-2020",
+      "drapeau": "autre",
+      "largeur": 509,
+      "hauteur": 720,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 75204,
+      "transparence": false,
+      "sujet": {
+        "x": 21.8,
+        "y": 7,
+        "l": 76.1,
+        "h": 72.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        48
+      ],
+      "cadrage_css": "55% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 69.6,
+        "bruit": 1.3,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "509 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Complet! · STAGE AU COEUR DU VERCORS · L'ART DE BOOSTER SA · VITALITÉ · 335€* · 3 jours complets en immersion · Du vendredi 30/10, 9h au Dimanche 1er/11, 17h · ",
+        "blocs": 10,
+        "surface": 27.9,
+        "details": [
+          {
+            "texte": "Complet!",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "STAGE AU COEUR DU VERCORS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'ART DE BOOSTER SA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VITALITÉ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "335€*",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "3 jours complets en immersion",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Du vendredi 30/10, 9h au Dimanche 1er/11, 17h",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Kundalini yoga - CRUsine : alimentation",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vivante - jeûne intermittent et randonnées",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Prends soin de ton corps pour que ton âme ait envie d'y rester",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "112707171f052b41",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "creme-chataignes.png",
+      "nom": "creme-chataignes",
+      "drapeau": "autre",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 2606130,
+      "transparence": true,
+      "sujet": {
+        "x": 13.2,
+        "y": 10.3,
+        "l": 66.2,
+        "h": 58.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        38
+      ],
+      "cadrage_css": "47% 38%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 42.1,
+        "bruit": 1.26,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "CRÈME DE · CHÂTAIGNES · Ingrédients · 2 poignées de châtaignes cuites à la · vapeur douce (panier marguerite, · Vitaliseur Marion...) · • enlever la peau des ch",
+        "blocs": 16,
+        "surface": 14.4,
+        "details": [
+          {
+            "texte": "CRÈME DE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CHÂTAIGNES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ingrédients",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "2 poignées de châtaignes cuites à la",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vapeur douce (panier marguerite,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Vitaliseur Marion...)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• enlever la peau des chataignes encore",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "chaudes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• la veille, faire tremper 4-6 dattes (ou",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "abricots)",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Recette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Mixer tous les ingrédients et rajouter",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2144c3b783232424",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "choco-buche-printaniere.jpg",
+      "nom": "choco-buche-printaniere",
+      "drapeau": "autre",
+      "largeur": 1747,
+      "hauteur": 1240,
+      "ratio": "1.41",
+      "ratio_valeur": 1.409,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 272981,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 5.2,
+        "l": 99.6,
+        "h": 77.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        32
+      ],
+      "cadrage_css": "53% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 72.1,
+        "bruit": 0.72,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "CHOCO-BÛCHE PRINTANIÈRE · Ingrédients · • couche du dessus : 3 cc de cacao cru, · 40g de beurre de cacao, 1 cs d'huile de · coco, 3 dattes Medjool à mixer dans ",
+        "blocs": 22,
+        "surface": 25.7,
+        "details": [
+          {
+            "texte": "CHOCO-BÛCHE PRINTANIÈRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ingrédients",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• couche du dessus : 3 cc de cacao cru,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "40g de beurre de cacao, 1 cs d'huile de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "coco, 3 dattes Medjool à mixer dans le",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "blender",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• couche du milieu : voir recette Mousse au",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "chocolat caramélisée",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• couche du bas : voir recette Chococo-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "mousse",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• croustillant du dessous : 40g de noix de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Grenoble, 20g d'amandes, 2 dattes",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "5b3335379b1b1983",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    }
+  ]
+}

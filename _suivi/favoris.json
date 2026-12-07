@@ -1,0 +1,495 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "bien-être"
+ ],
+ "metier": "naturopathe nutrition",
+ "besoin": [],
+ "ton": [
+  "chaleureux"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "naturomana-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "vizrok-maquette",
+   "client": "boutique de vêtements de sport, accessoires et nutrition d'une marque fabriquée à la demande",
+   "metier": "vêtements de sport",
+   "pourquoi": "Vêtements de sport : noir et vert néon, capitales, produits sur fond noir.",
+   "proche": [
+    "même métier"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 86,
+   "en_ligne": "https://vizrok-maquette.vercel.app",
+   "moment": {
+    "nom": "Quatre disques, dix-huit pièces",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur charge la barre de musculation en défilant : chacun des quatre disques de fonte ouvre une collection.",
+    "comprend": "Il comprend le catalogue d'un coup d'œil : quatre collections, dix-huit pièces.",
+    "ensuite": "Il peut ensuite ouvrir une pièce et l'ajouter au panier.",
+    "mecanique": "section épinglée, disques qui glissent sur la barre, panneau de la collection qui change",
+    "images": [
+     "moments/vizrok-maquette/collections-1.jpg",
+     "moments/vizrok-maquette/collections-2.jpg"
+    ],
+    "fiche": "sections/vizrok-maquette/collections.json",
+    "video": "medias/vizrok-maquette/collections-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "vizrok-maquette/debut",
+     "note_section": 5,
+     "titre": "Built to Perform.",
+     "capture": "medias/vizrok-maquette/debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "produits",
+     "id": "vizrok-maquette/collections",
+     "note_section": 5,
+     "titre": "Quatre disques, dix-huit pièces.",
+     "capture": "medias/vizrok-maquette/collections-p1440.jpg",
+     "video": "medias/vizrok-maquette/collections-p720.mp4",
+     "fiche": "sections/vizrok-maquette/collections.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app"
+    },
+    {
+     "page": "boutique",
+     "role": "ouverture",
+     "id": "vizrok-maquette/boutique-debut",
+     "note_section": 4,
+     "titre": "Boutique",
+     "capture": "medias/vizrok-maquette/boutique-debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/boutique-debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/boutique-debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/boutique"
+    },
+    {
+     "page": "nutrition",
+     "role": "produits",
+     "id": "vizrok-maquette/nutrition-gamme",
+     "note_section": 5,
+     "titre": "Cinq produits, un shaker.",
+     "capture": "medias/vizrok-maquette/nutrition-gamme-p1440.jpg",
+     "video": "medias/vizrok-maquette/nutrition-gamme-p720.mp4",
+     "fiche": "sections/vizrok-maquette/nutrition-gamme.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/nutrition"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "vizrok-maquette/debut",
+     "note_section": 5,
+     "titre": "Built to Perform.",
+     "capture": "medias/vizrok-maquette/debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/vizrok-maquette/collections-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/vizrok-maquette/collections-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "boutique",
+     "role": "ouverture",
+     "id": "vizrok-maquette/boutique-debut",
+     "note_section": 4,
+     "titre": "Boutique",
+     "capture": "medias/vizrok-maquette/boutique-debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/boutique-debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/boutique-debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/boutique"
+    },
+    {
+     "page": "nutrition",
+     "role": "produits",
+     "id": "vizrok-maquette/nutrition-gamme",
+     "note_section": 5,
+     "titre": "Cinq produits, un shaker.",
+     "capture": "medias/vizrok-maquette/nutrition-gamme-p1440.jpg",
+     "video": "medias/vizrok-maquette/nutrition-gamme-p720.mp4",
+     "fiche": "sections/vizrok-maquette/nutrition-gamme.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/nutrition"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "ice-attitude-maquette",
+   "client": "association de team building survie douce, stages de survie, anniversaires et EVG en forêt, à Marly-le-Roi et partout en France",
+   "metier": "stages de survie en forêt",
+   "pourquoi": "Survie en forêt : nuit de forêt et braise orange, feu WebGL qu'on attise, journée où le soleil tourne, équipe autour du feu.",
+   "proche": [
+    "activité proche",
+    "ambiance chaleureux"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 87,
+   "en_ligne": "https://ice-attitude-maquette.vercel.app",
+   "moment": {
+    "nom": "Le feu à attiser",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur maintient le clic pour attiser un feu de camp dans la forêt de nuit ; des braises suivent son pointeur.",
+    "comprend": "Il comprend que le stage commence par là : faire du feu, revenir à l'essentiel.",
+    "ensuite": "Il peut ensuite descendre vers les formules ; le titre se consume en quittant l'écran.",
+    "mecanique": "feu WebGL dans la photo, braises au pointeur, titre qui se consume au défilement",
+    "images": [
+     "moments/ice-attitude-maquette/ouverture-1.jpg",
+     "moments/ice-attitude-maquette/ouverture-2.jpg"
+    ],
+    "fiche": "sections/ice-attitude-maquette/ouverture.json",
+    "video": "medias/ice-attitude-maquette/ouverture-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/ouverture",
+     "note_section": 5,
+     "titre": "ICE Attitude, ICE Attitude",
+     "capture": "medias/ice-attitude-maquette/ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "ice-attitude-maquette/journee",
+     "note_section": 5,
+     "titre": "Une journée en forêt",
+     "capture": "medias/ice-attitude-maquette/journee-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/journee-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/journee.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "page": "stage-survie",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/stage-survie-ouverture",
+     "note_section": 4,
+     "titre": "Les bases de la survie",
+     "capture": "medias/ice-attitude-maquette/stage-survie-ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/stage-survie-ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/stage-survie-ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/stage-survie"
+    },
+    {
+     "page": "team-building",
+     "role": "manifeste",
+     "id": "ice-attitude-maquette/team-building-objectifs",
+     "note_section": 4,
+     "titre": "Ce que vos équipes y gagnent",
+     "capture": "medias/ice-attitude-maquette/team-building-objectifs-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/team-building-objectifs-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/team-building-objectifs.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/team-building"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "ice-attitude-maquette/journee",
+     "note_section": 5,
+     "titre": "Une journée en forêt",
+     "capture": "medias/ice-attitude-maquette/journee-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/journee-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/journee.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/ice-attitude-maquette/ouverture-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/ice-attitude-maquette/ouverture-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "stage-survie",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/stage-survie-ouverture",
+     "note_section": 4,
+     "titre": "Les bases de la survie",
+     "capture": "medias/ice-attitude-maquette/stage-survie-ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/stage-survie-ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/stage-survie-ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/stage-survie"
+    },
+    {
+     "page": "team-building",
+     "role": "manifeste",
+     "id": "ice-attitude-maquette/team-building-objectifs",
+     "note_section": 4,
+     "titre": "Ce que vos équipes y gagnent",
+     "capture": "medias/ice-attitude-maquette/team-building-objectifs-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/team-building-objectifs-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/team-building-objectifs.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/team-building"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "meteofr-maquette",
+   "client": "service de météo indépendant par commune avec application Android (prévisions, radar, vigilance)",
+   "metier": "service météo",
+   "pourquoi": "Météo : bleu ciel, données en grand, cartes et courbes.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 83,
+   "en_ligne": "https://meteofr-maquette.vercel.app",
+   "moment": {
+    "nom": "Les 24 prochaines heures",
+    "famille": "temps-qui-passe",
+    "famille_2": null,
+    "forme": "defilement-et-main",
+    "voit": "Le visiteur fait passer vingt-quatre heures en défilant : le ciel va du jour à la nuit, et la courbe des températures se parcourt au doigt.",
+    "comprend": "Il comprend le temps qu'il fera heure par heure, sans lire un tableau.",
+    "ensuite": "Il peut ensuite chercher sa commune ou voir les seize jours.",
+    "mecanique": "section épinglée, ciel dont l'ambiance change, courbe SVG à explorer",
+    "images": [
+     "moments/meteofr-maquette/heures-1.jpg",
+     "moments/meteofr-maquette/heures-2.jpg"
+    ],
+    "fiche": "sections/meteofr-maquette/heures.json",
+    "video": "medias/meteofr-maquette/heures-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "meteofr-maquette/ciel",
+     "note_section": 5,
+     "titre": "Le ciel de votre commune, en direct.",
+     "capture": "medias/meteofr-maquette/ciel-p1440.jpg",
+     "video": "medias/meteofr-maquette/ciel-p720.mp4",
+     "fiche": "sections/meteofr-maquette/ciel.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "outil-interactif",
+     "id": "meteofr-maquette/heures",
+     "note_section": 5,
+     "titre": "Les 24 prochaines heures, en accéléré",
+     "capture": "medias/meteofr-maquette/heures-p1440.jpg",
+     "video": "medias/meteofr-maquette/heures-p720.mp4",
+     "fiche": "sections/meteofr-maquette/heures.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "page": "commune",
+     "role": "ouverture",
+     "id": "meteofr-maquette/commune-debut",
+     "note_section": 5,
+     "titre": "Paris",
+     "capture": "medias/meteofr-maquette/commune-debut-p1440.jpg",
+     "video": "medias/meteofr-maquette/commune-debut-p720.mp4",
+     "fiche": "sections/meteofr-maquette/commune-debut.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/commune"
+    },
+    {
+     "page": "application",
+     "role": "offre",
+     "id": "meteofr-maquette/application-fonctions",
+     "note_section": 4,
+     "titre": "Tout ce que fait l'appli",
+     "capture": "medias/meteofr-maquette/application-fonctions-p1440.jpg",
+     "video": "medias/meteofr-maquette/application-fonctions-p720.mp4",
+     "fiche": "sections/meteofr-maquette/application-fonctions.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/application"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "meteofr-maquette/ciel",
+     "note_section": 5,
+     "titre": "Le ciel de votre commune, en direct.",
+     "capture": "medias/meteofr-maquette/ciel-p1440.jpg",
+     "video": "medias/meteofr-maquette/ciel-p720.mp4",
+     "fiche": "sections/meteofr-maquette/ciel.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/meteofr-maquette/heures-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/meteofr-maquette/heures-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "commune",
+     "role": "ouverture",
+     "id": "meteofr-maquette/commune-debut",
+     "note_section": 5,
+     "titre": "Paris",
+     "capture": "medias/meteofr-maquette/commune-debut-p1440.jpg",
+     "video": "medias/meteofr-maquette/commune-debut-p720.mp4",
+     "fiche": "sections/meteofr-maquette/commune-debut.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/commune"
+    },
+    {
+     "page": "application",
+     "role": "offre",
+     "id": "meteofr-maquette/application-fonctions",
+     "note_section": 4,
+     "titre": "Tout ce que fait l'appli",
+     "capture": "medias/meteofr-maquette/application-fonctions-p1440.jpg",
+     "video": "medias/meteofr-maquette/application-fonctions-p720.mp4",
+     "fiche": "sections/meteofr-maquette/application-fonctions.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/application"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "exco-maquette",
+   "client": "réseau de cabinets indépendants d'expertise comptable, d'audit et de conseil (139 cabinets, 23 groupes, France et 14 autres pays), site bilingue de 215 pages",
+   "metier": "réseau d'experts-comptables",
+   "pourquoi": "Réseau d'experts-comptables : 215 pages dans un seul système, cabinets ouverts en direct, trouveur de 139 cabinets.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 88,
+   "en_ligne": "https://exco-maquette.vercel.app",
+   "moment": {
+    "nom": "Trouvez votre cabinet",
+    "famille": "outil-utile",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur cherche par ville ou code postal sur une carte de France où les 139 cabinets se relient à leur groupe par des lignes qui se tracent.",
+    "comprend": "Il comprend la taille du réseau, et quel cabinet est près de chez lui, ouvert ou non à cette heure.",
+    "ensuite": "Il peut ensuite ouvrir la fiche de ce cabinet.",
+    "mecanique": "carte SVG, 139 fiches réelles, recherche, « autour de moi », filtres par service",
+    "images": [
+     "moments/exco-maquette/cabinets-1.jpg",
+     "moments/exco-maquette/cabinets-2.jpg"
+    ],
+    "fiche": "sections/exco-maquette/cabinets.json",
+    "video": "medias/exco-maquette/cabinets-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "exco-maquette/hero",
+     "note_section": 5,
+     "titre": "Rendre simple et naturel l’entrepreneuriat.",
+     "capture": "medias/exco-maquette/hero-p1440.jpg",
+     "video": "medias/exco-maquette/hero-p720.mp4",
+     "fiche": "sections/exco-maquette/hero.json",
+     "en_ligne": "https://exco-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "carte",
+     "id": "exco-maquette/cabinets",
+     "note_section": 5,
+     "titre": "Trouvez votre cabinet",
+     "capture": "medias/exco-maquette/cabinets-p1440.jpg",
+     "video": "medias/exco-maquette/cabinets-p720.mp4",
+     "fiche": "sections/exco-maquette/cabinets.json",
+     "en_ligne": "https://exco-maquette.vercel.app"
+    },
+    {
+     "page": "cabinets",
+     "role": "ouverture",
+     "id": "exco-maquette/cabinets-ihero",
+     "note_section": 4,
+     "titre": "Trouver un cabinet Exco",
+     "capture": "medias/exco-maquette/cabinets-ihero-p1440.jpg",
+     "video": "medias/exco-maquette/cabinets-ihero-p720.mp4",
+     "fiche": "sections/exco-maquette/cabinets-ihero.json",
+     "en_ligne": "https://exco-maquette.vercel.app/cabinets"
+    },
+    {
+     "page": "services/expertise-comptable",
+     "role": "agenda",
+     "id": "exco-maquette/services-expertise-comptable-band-3",
+     "note_section": 5,
+     "titre": "L’année comptable, mois par mois",
+     "capture": "medias/exco-maquette/services-expertise-comptable-band-3-p1440.jpg",
+     "video": "medias/exco-maquette/services-expertise-comptable-band-3-p720.mp4",
+     "fiche": "sections/exco-maquette/services-expertise-comptable-band-3.json",
+     "en_ligne": "https://exco-maquette.vercel.app/services/expertise-comptable"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "exco-maquette/hero",
+     "note_section": 5,
+     "titre": "Rendre simple et naturel l’entrepreneuriat.",
+     "capture": "medias/exco-maquette/hero-p1440.jpg",
+     "video": "medias/exco-maquette/hero-p720.mp4",
+     "fiche": "sections/exco-maquette/hero.json",
+     "en_ligne": "https://exco-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/exco-maquette/cabinets-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/exco-maquette/cabinets-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "cabinets",
+     "role": "ouverture",
+     "id": "exco-maquette/cabinets-ihero",
+     "note_section": 4,
+     "titre": "Trouver un cabinet Exco",
+     "capture": "medias/exco-maquette/cabinets-ihero-p1440.jpg",
+     "video": "medias/exco-maquette/cabinets-ihero-p720.mp4",
+     "fiche": "sections/exco-maquette/cabinets-ihero.json",
+     "en_ligne": "https://exco-maquette.vercel.app/cabinets"
+    },
+    {
+     "page": "services/expertise-comptable",
+     "role": "agenda",
+     "id": "exco-maquette/services-expertise-comptable-band-3",
+     "note_section": 5,
+     "titre": "L’année comptable, mois par mois",
+     "capture": "medias/exco-maquette/services-expertise-comptable-band-3-p1440.jpg",
+     "video": "medias/exco-maquette/services-expertise-comptable-band-3-p720.mp4",
+     "fiche": "sections/exco-maquette/services-expertise-comptable-band-3.json",
+     "en_ligne": "https://exco-maquette.vercel.app/services/expertise-comptable"
+    }
+   ]
+  }
+ ]
+}

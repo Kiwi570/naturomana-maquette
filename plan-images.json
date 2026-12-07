@@ -1,0 +1,484 @@
+[
+ {
+  "source": "recu/prepare/logo-transparent.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Naturomana",
+  "largeurs": [
+   240,
+   480,
+   960
+  ]
+ },
+ {
+  "source": "recu/site/naturomana-recu/evenements-venir.jpg",
+  "nom": "peggy",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1100
+  ],
+  "alt": "Peggy Vinay, naturopathe, souriante, devant un mur clair",
+  "beaute": 4,
+  "page": "accueil"
+ },
+ {
+  "source": "recu/site/naturomana-recu/sejours-vitalite-jeunes-monodietes.png",
+  "nom": "randonnee",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1024,
+   1500
+  ],
+  "alt": "Un groupe de stagiaires en randonnée face à une vallée de montagne",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/naturomana-recu/zoom-ortie.png",
+  "nom": "ortie",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800
+  ],
+  "alt": "Une assiette d'orties fraîchement cueillies",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/naturomana-recu/canneles-mousse-verveine-petit.png",
+  "nom": "canneles",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800
+  ],
+  "alt": "Cannelés crus à la mousse de verveine",
+  "beaute": 3
+ },
+ {
+  "source": "recu/prepare/lait-or-photo.jpg",
+  "nom": "recette-lait-or",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   700
+  ],
+  "alt": "Lait d'or au curcuma, dattes et abricots secs",
+  "beaute": 3
+ },
+ {
+  "source": "recu/prepare/soupe-crue-soir-photo.jpg",
+  "nom": "recette-soupe-crue",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   700
+  ],
+  "alt": "Soupe crue du soir, verte, à la menthe",
+  "beaute": 3
+ },
+ {
+  "source": "recu/prepare/choco-poire-vapeur-photo.jpg",
+  "nom": "recette-choco-poire",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   700
+  ],
+  "alt": "Petits gâteaux choco-poire cuits à la vapeur douce",
+  "beaute": 3
+ },
+ {
+  "source": "recu/prepare/guacamole-photo.jpg",
+  "nom": "recette-guacamole",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   700
+  ],
+  "cadrage": [
+   50,
+   22
+  ],
+  "alt": "Guacamole sur crackers, à l'apéritif",
+  "beaute": 3
+ },
+ {
+  "source": "recu/prepare/dessert-amande-vanille-photo.jpg",
+  "nom": "recette-amande-vanille",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   700
+  ],
+  "alt": "Dessert amande-vanille aux baies de goji",
+  "beaute": 3
+ },
+ {
+  "source": "recu/prepare/kefir-fruits-photo.jpg",
+  "nom": "recette-kefir",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   700
+  ],
+  "cadrage": [
+   50,
+   25
+  ],
+  "alt": "Kéfir de fruits en bouteilles",
+  "beaute": 3
+ },
+ {
+  "source": "recu/prepare/creme-chataignes-photo.jpg",
+  "nom": "recette-chataignes",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   700
+  ],
+  "alt": "Crème de châtaignes et dattes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/prepare/choco-buche-printaniere-photo.jpg",
+  "nom": "recette-choco-buche",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   700
+  ],
+  "alt": "Choco-bûche printanière, tranche",
+  "beaute": 3
+ },
+ {
+  "source": "recu/prepare/legumes-lactogermentes-2-photo.jpg",
+  "nom": "recette-lactofermentes",
+  "role": "vignette",
+  "ratio": "4:5",
+  "largeurs": [
+   400,
+   700
+  ],
+  "cadrage": [
+   50,
+   25
+  ],
+  "alt": "Bocaux de légumes lactofermentés",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/naturomana-recu/choco-buche-printaniere.jpg",
+  "nom": "carte-choco-buche",
+  "role": "galerie",
+  "ratio": "1747:1240",
+  "largeurs": [
+   960,
+   1600
+  ],
+  "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/naturomana-recu/creme-chataignes.png",
+  "nom": "carte-chataignes",
+  "role": "galerie",
+  "ratio": "1747:1240",
+  "largeurs": [
+   960,
+   1600
+  ],
+  "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/naturomana-recu/dessert-amande-vanille.png",
+  "nom": "carte-amande-vanille",
+  "role": "galerie",
+  "ratio": "1747:1240",
+  "largeurs": [
+   960,
+   1600
+  ],
+  "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/naturomana-recu/guacamole.jpg",
+  "nom": "carte-guacamole",
+  "role": "galerie",
+  "ratio": "1747:1240",
+  "largeurs": [
+   960,
+   1600
+  ],
+  "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/naturomana-recu/kefir-fruits.jpg",
+  "nom": "carte-kefir",
+  "role": "galerie",
+  "ratio": "1747:1240",
+  "largeurs": [
+   960,
+   1600
+  ],
+  "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/naturomana-recu/legumes-lactogermentes-2.jpg",
+  "nom": "carte-lactofermentes",
+  "role": "galerie",
+  "ratio": "1747:1240",
+  "largeurs": [
+   960,
+   1600
+  ],
+  "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/naturomana-recu/choco-poire-vapeur.jpg",
+  "nom": "carte-choco-poire",
+  "role": "galerie",
+  "ratio": "1747:1240",
+  "largeurs": [
+   960,
+   1600
+  ],
+  "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/naturomana-recu/soupe-crue-soir.jpg",
+  "nom": "carte-soupe-crue",
+  "role": "galerie",
+  "ratio": "1747:1240",
+  "largeurs": [
+   960,
+   1600
+  ],
+  "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/naturomana-recu/lait-or.jpg",
+  "nom": "carte-lait-or",
+  "role": "galerie",
+  "ratio": "1747:1240",
+  "largeurs": [
+   960,
+   1600
+  ],
+  "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/accueil-infusion.jpg",
+  "nom": "grok/accueil-infusion",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1000
+  ],
+  "page": "Accueil",
+  "emplacement": "Le ventre (carte)",
+  "priorite": "Indispensable",
+  "alt": "Théière en verre d'infusion de fenouil et de menthe",
+  "beaute": 4,
+  "consigne_scene": "A clear glass teapot of fennel, mint and chamomile infusion with gentle steam, a few fennel seeds and fresh mint leaves scattered on raw cream linen, a small handmade ceramic cup beside it, calm and generous negative space at the top"
+ },
+ {
+  "source": "recu/grok/accueil-assiette.jpg",
+  "nom": "grok/accueil-assiette",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1000
+  ],
+  "page": "Accueil",
+  "emplacement": "L'assiette (carte)",
+  "priorite": "Indispensable",
+  "alt": "Bol coloré de légumes vapeur, quinoa, avocat et herbes",
+  "beaute": 5,
+  "consigne_scene": "Top view of a colourful anti-inflammatory bowl in a handmade ceramic bowl: steamed broccoli and carrots, quinoa, avocado slices, a turmeric-coloured sauce, fresh herbs and toasted seeds, on a saffron-yellow linen tablecloth"
+ },
+ {
+  "source": "recu/grok/accueil-foret.jpg",
+  "source_mobile": "recu/grok/accueil-foret-portrait.jpg",
+  "nom": "grok/accueil-foret",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "4:5",
+  "page": "Accueil",
+  "emplacement": "Séjours (fond)",
+  "priorite": "Conseillée",
+  "zone_texte": "gauche",
+  "alt": "Vallée boisée et crête calcaire au lever du jour",
+  "beaute": 5,
+  "consigne_scene": "A wide view of a quiet forested limestone valley in Provence at dawn, wild oak and pine forest rising toward a pale rocky ridge, soft mist lying in the valley, a narrow footpath, no people, calm sky in the left half"
+ },
+ {
+  "source": "recu/grok/digestif-ouverture.jpg",
+  "source_mobile": "recu/grok/digestif-ouverture-portrait.jpg",
+  "nom": "grok/digestif-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "page": "Troubles digestifs",
+  "emplacement": "Ouverture",
+  "priorite": "Indispensable",
+  "zone_texte": "gauche",
+  "alt": "Bocaux de légumes lactofermentés à contre-jour",
+  "beaute": 5,
+  "consigne_scene": "Three glass jars of homemade lacto-fermented vegetables (red cabbage, carrots, beetroot) on a pale wooden table, backlit by a bright window, tiny bubbles rising in the brine, jars placed in the right half of the frame, warm cream wall",
+  "mobile": "9:16",
+  "cadrage": [
+   72,
+   55
+  ]
+ },
+ {
+  "source": "recu/grok/digestif-kefir.jpg",
+  "nom": "grok/digestif-kefir",
+  "role": "carte-service",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   784
+  ],
+  "page": "Troubles digestifs",
+  "emplacement": "Le microbiote",
+  "priorite": "Facultative",
+  "alt": "Grains de kéfir de fruits dans un bocal, à contre-jour",
+  "beaute": 4,
+  "consigne_scene": "Macro photograph of translucent water kefir grains in a glass jar with tiny bubbles, backlit by warm light, a slice of lemon and a dried fig floating"
+ },
+ {
+  "source": "recu/grok/alimentation-ouverture.jpg",
+  "source_mobile": "recu/grok/alimentation-ouverture-portrait.jpg",
+  "nom": "grok/alimentation-ouverture",
+  "role": "ouverture",
+  "ratio": "21:9",
+  "mobile": "4:5",
+  "page": "Alimentation et psychonutrition",
+  "emplacement": "Bandeau d'ouverture",
+  "priorite": "Indispensable",
+  "alt": "Bol de lait d'or au curcuma, cannelle et dattes sur du lin",
+  "beaute": 4,
+  "consigne_scene": "A wide still life of a bowl of golden turmeric milk with gentle steam, two cinnamon sticks and a few dates on cream raw linen, seen from slightly above, the bowl on the right third, quiet empty linen on the left",
+  "cadrage": [
+   66,
+   50
+  ]
+ },
+ {
+  "source": "recu/grok/alimentation-groupe.jpg",
+  "nom": "grok/alimentation-groupe",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "Alimentation et psychonutrition",
+  "emplacement": "Programme de groupe",
+  "priorite": "Conseillée",
+  "alt": "Coussins en cercle dans une salle lumineuse, une théière au centre",
+  "beaute": 5,
+  "consigne_scene": "A bright calm workshop room with eight round floor cushions arranged in a circle on a pale wooden floor, a low table with a ceramic teapot in the centre, green plants, soft morning light, no people"
+ },
+ {
+  "source": "recu/grok/cuisine-ouverture.jpg",
+  "source_mobile": "recu/grok/cuisine-ouverture-portrait.jpg",
+  "nom": "grok/cuisine-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "page": "Cuisine et séjours",
+  "emplacement": "Ouverture",
+  "priorite": "Indispensable",
+  "zone_texte": "gauche",
+  "alt": "Panier vapeur ouvert, légumes colorés et vapeur douce",
+  "beaute": 4,
+  "consigne_scene": "An open stacked bamboo steamer basket full of colourful steamed vegetables (broccoli, carrots, purple sweet potato), generous soft steam rising, on a pale wooden kitchen counter, warm side light, basket placed in the right half of the frame",
+  "mobile": "9:16",
+  "cadrage": [
+   40,
+   55
+  ]
+ },
+ {
+  "source": "recu/grok/cuisine-atelier.jpg",
+  "nom": "grok/cuisine-atelier",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "Cuisine et séjours",
+  "emplacement": "Cours de cuisine",
+  "priorite": "Conseillée",
+  "alt": "Table d'atelier de cuisine : planches, légumes coupés, épices",
+  "beaute": 5,
+  "consigne_scene": "A cooking workshop table seen from above: wooden chopping boards with sliced vegetables, small bowls of turmeric, ginger and seeds, bunches of fresh herbs, a cast iron pot, folded linen aprons, no people"
+ },
+ {
+  "source": "recu/grok/sejour-gite.jpg",
+  "nom": "grok/sejour-gite",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "Cuisine et séjours",
+  "emplacement": "Séjours",
+  "priorite": "Conseillée",
+  "alt": "Terrasse en bois au lever du soleil, tapis roulés et théière",
+  "beaute": 5,
+  "consigne_scene": "A simple wooden terrace of a rustic stone eco-lodge in green hills at sunrise, a few rolled yoga mats on a bench, a wooden table with a ceramic teapot, chestnut trees around, no people"
+ },
+ {
+  "source": "recu/grok/rdv-ouverture.jpg",
+  "nom": "grok/rdv-ouverture",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1000
+  ],
+  "page": "Tarifs et rendez-vous",
+  "emplacement": "Ouverture (colonne)",
+  "priorite": "Indispensable",
+  "alt": "Tasse d'infusion et carnet vierge près d'une fenêtre",
+  "beaute": 4,
+  "consigne_scene": "A cup of herbal infusion and an open notebook with completely blank pages and a pencil on a light oak desk by a window, a small vase of fresh rosemary, soft morning light"
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "404",
+  "ratio": "16:9",
+  "mobile": true,
+  "page": "404",
+  "emplacement": "Ouverture",
+  "priorite": "Conseillée",
+  "zone_texte": "gauche",
+  "alt": "Assiette vide et un brin de menthe sur une nappe jaune",
+  "beaute": 4,
+  "consigne_scene": "An empty handmade cream ceramic plate on a saffron-yellow linen tablecloth with a single sprig of fresh mint, top view, the plate in the right half, lots of empty tablecloth on the left",
+  "cadrage": [
+   55,
+   50
+  ]
+ }
+]

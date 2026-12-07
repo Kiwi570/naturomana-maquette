@@ -1,0 +1,16 @@
+{
+ "seances": [
+  { "id": "naturopathie", "nom": "Consultation de naturopathie", "duree": "1 h", "prix": "70 €", "lieu": "Au cabinet ou en visio", "texte": "Le bilan complet : motif, examen naturopathique de tous les systèmes, vitalité, toxémie et émonctoires, objectifs définis ensemble." },
+  { "id": "therapie", "nom": "Thérapie de l'alimentation", "duree": "1 h", "prix": "60 €", "lieu": "Au cabinet ou en visio", "texte": "Nutrition et reconnexion à son corps : TCC, psychonutrition, EFT, respiration, visualisation et gestion du stress." },
+  { "id": "suivi-cabinet", "nom": "Suivi au cabinet", "duree": "30 à 45 min", "prix": "dès 40 €", "lieu": "Au cabinet", "texte": "Faire le point, ajuster, avancer à votre rythme." },
+  { "id": "suivi-visio", "nom": "Suivi en visio", "duree": "20 à 45 min", "prix": "dès 30 €", "lieu": "En visio", "texte": "Le même suivi, depuis chez vous." },
+  { "id": "jeune", "nom": "Appel aptitude au jeûne", "duree": "15 min", "prix": "Gratuit", "lieu": "En visio", "texte": "Savoir si le jeûne est pour vous, avant de vous lancer." }
+ ],
+ "formules": [
+  { "nom": "Naturo4séances", "prix": "186 €", "detail": "4 séances sur 3 mois : consultation de naturopathie, massage harmonisant ayurvédique, accompagnement au jeûne." },
+  { "nom": "Alimentation émotionnelle", "prix": "120 € par mois", "detail": "Thérapie de l'alimentation sur 4 mois. Ce travail demande du temps : au moins 9 mois pour dénouer les schémas." },
+  { "nom": "Carnet de 3 massages ayurvédiques", "prix": "165 €", "detail": "Massage harmonisant ayurvédique, valable 4 mois." },
+  { "nom": "Carnet de 5 massages ayurvédiques", "prix": "260 €", "detail": "Massage harmonisant ayurvédique, valable 7 mois." },
+  { "nom": "Massage Kobido", "prix": "215 €", "detail": "Massage du visage de type Kobido, valable 3 mois." }
+ ]
+}

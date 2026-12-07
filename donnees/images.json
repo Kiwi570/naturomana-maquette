@@ -1,0 +1,2451 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/prepare/logo-transparent.png",
+    "role": "logo",
+    "alt": "Naturomana",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "93c1e5a6fce7e1df",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp",
+      "logo-960.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 10230,
+      "logo-480.webp": 25638,
+      "logo-960.webp": 67074
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Naturomana\", sizes: '240px' })"
+  },
+  "peggy": {
+    "nom": "peggy",
+    "source": "recu/site/naturomana-recu/evenements-venir.jpg",
+    "role": "portrait",
+    "alt": "Peggy Vinay, naturopathe, souriante, devant un mur clair",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "667de1ce5ace2d9a",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1100
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 355,
+      "top": 0,
+      "width": 1170,
+      "height": 1462,
+      "source": [
+        2000,
+        1462
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "peggy-480.webp",
+      "peggy-800.webp",
+      "peggy-1100.webp"
+    ],
+    "poids": {
+      "peggy-480.webp": 42856,
+      "peggy-800.webp": 107888,
+      "peggy-1100.webp": 174702
+    },
+    "media": "c.media({ nom: 'peggy', alt: \"Peggy Vinay, naturopathe, souriante, devant un mur clair\", cadrage: '50% 47%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "randonnee": {
+    "nom": "randonnee",
+    "source": "recu/site/naturomana-recu/sejours-vitalite-jeunes-monodietes.png",
+    "role": "galerie",
+    "alt": "Un groupe de stagiaires en randonnée face à une vallée de montagne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "28f570685070127a",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024,
+      1500
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 14.7,
+      "y": 37.9,
+      "l": 69.1,
+      "h": 27.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 127,
+      "width": 1534,
+      "height": 1151,
+      "source": [
+        1534,
+        1278
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "randonnee-640.webp",
+      "randonnee-1024.webp",
+      "randonnee-1500.webp"
+    ],
+    "poids": {
+      "randonnee-640.webp": 71782,
+      "randonnee-1024.webp": 152368,
+      "randonnee-1500.webp": 250060
+    },
+    "media": "c.media({ nom: 'randonnee', alt: \"Un groupe de stagiaires en randonnée face à une vallée de montagne\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "ortie": {
+    "nom": "ortie",
+    "source": "recu/site/naturomana-recu/zoom-ortie.png",
+    "role": "vignette",
+    "alt": "Une assiette d'orties fraîchement cueillies",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1c890067a5710c23",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 2,
+      "y": 16.5,
+      "l": 96.1,
+      "h": 76.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 28,
+      "width": 870,
+      "height": 1088,
+      "source": [
+        870,
+        1216
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ortie-480.webp",
+      "ortie-800.webp"
+    ],
+    "poids": {
+      "ortie-480.webp": 61400,
+      "ortie-800.webp": 155502
+    },
+    "media": "c.media({ nom: 'ortie', alt: \"Une assiette d'orties fraîchement cueillies\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "canneles": {
+    "nom": "canneles",
+    "source": "recu/site/naturomana-recu/canneles-mousse-verveine-petit.png",
+    "role": "vignette",
+    "alt": "Cannelés crus à la mousse de verveine",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "494a13b1595b337c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "47% 39%",
+    "sujet": {
+      "x": 0.1,
+      "y": 11.4,
+      "l": 94,
+      "h": 57.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 968,
+      "height": 1210,
+      "source": [
+        998,
+        1210
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "canneles-480.webp",
+      "canneles-800.webp"
+    ],
+    "poids": {
+      "canneles-480.webp": 53372,
+      "canneles-800.webp": 120314
+    },
+    "media": "c.media({ nom: 'canneles', alt: \"Cannelés crus à la mousse de verveine\", cadrage: '47% 39%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "recette-lait-or": {
+    "nom": "recette-lait-or",
+    "source": "recu/prepare/lait-or-photo.jpg",
+    "role": "vignette",
+    "alt": "Lait d'or au curcuma, dattes et abricots secs",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "64946f92af2fcbbc",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 98,
+      "width": 854,
+      "height": 1068,
+      "source": [
+        854,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "recette-lait-or-400.webp",
+      "recette-lait-or-700.webp"
+    ],
+    "poids": {
+      "recette-lait-or-400.webp": 32208,
+      "recette-lait-or-700.webp": 85348
+    },
+    "media": "c.media({ nom: 'recette-lait-or', alt: \"Lait d'or au curcuma, dattes et abricots secs\", cadrage: '46% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "recette-soupe-crue": {
+    "nom": "recette-soupe-crue",
+    "source": "recu/prepare/soupe-crue-soir-photo.jpg",
+    "role": "vignette",
+    "alt": "Soupe crue du soir, verte, à la menthe",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "69da37a8b4afee7a",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "50% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 854,
+      "height": 1068,
+      "source": [
+        854,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "recette-soupe-crue-400.webp",
+      "recette-soupe-crue-700.webp"
+    ],
+    "poids": {
+      "recette-soupe-crue-400.webp": 34074,
+      "recette-soupe-crue-700.webp": 74048
+    },
+    "media": "c.media({ nom: 'recette-soupe-crue', alt: \"Soupe crue du soir, verte, à la menthe\", cadrage: '50% 36%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "recette-choco-poire": {
+    "nom": "recette-choco-poire",
+    "source": "recu/prepare/choco-poire-vapeur-photo.jpg",
+    "role": "vignette",
+    "alt": "Petits gâteaux choco-poire cuits à la vapeur douce",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b462ca1204894567",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 74,
+      "width": 854,
+      "height": 1068,
+      "source": [
+        854,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "recette-choco-poire-400.webp",
+      "recette-choco-poire-700.webp"
+    ],
+    "poids": {
+      "recette-choco-poire-400.webp": 25102,
+      "recette-choco-poire-700.webp": 61504
+    },
+    "media": "c.media({ nom: 'recette-choco-poire', alt: \"Petits gâteaux choco-poire cuits à la vapeur douce\", cadrage: '49% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "recette-guacamole": {
+    "nom": "recette-guacamole",
+    "source": "recu/prepare/guacamole-photo.jpg",
+    "role": "vignette",
+    "alt": "Guacamole sur crackers, à l'apéritif",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "aa160ac26a659851",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "50% 24%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 920,
+      "height": 1150,
+      "source": [
+        920,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "recette-guacamole-400.webp",
+      "recette-guacamole-700.webp"
+    ],
+    "poids": {
+      "recette-guacamole-400.webp": 37662,
+      "recette-guacamole-700.webp": 93364
+    },
+    "media": "c.media({ nom: 'recette-guacamole', alt: \"Guacamole sur crackers, à l'apéritif\", cadrage: '50% 24%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "recette-amande-vanille": {
+    "nom": "recette-amande-vanille",
+    "source": "recu/prepare/dessert-amande-vanille-photo.jpg",
+    "role": "vignette",
+    "alt": "Dessert amande-vanille aux baies de goji",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e80fdcbb8ea9e716",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 13,
+      "l": 95.7,
+      "h": 82.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 93,
+      "width": 863,
+      "height": 1079,
+      "source": [
+        863,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "recette-amande-vanille-400.webp",
+      "recette-amande-vanille-700.webp"
+    ],
+    "poids": {
+      "recette-amande-vanille-400.webp": 38834,
+      "recette-amande-vanille-700.webp": 100892
+    },
+    "media": "c.media({ nom: 'recette-amande-vanille', alt: \"Dessert amande-vanille aux baies de goji\", cadrage: '49% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "recette-kefir": {
+    "nom": "recette-kefir",
+    "source": "recu/prepare/kefir-fruits-photo.jpg",
+    "role": "vignette",
+    "alt": "Kéfir de fruits en bouteilles",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8c6b3a5d467adbf4",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "50% 29%",
+    "sujet": {
+      "x": 0,
+      "y": 14.5,
+      "l": 100,
+      "h": 85.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 854,
+      "height": 1068,
+      "source": [
+        854,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "recette-kefir-400.webp",
+      "recette-kefir-700.webp"
+    ],
+    "poids": {
+      "recette-kefir-400.webp": 25690,
+      "recette-kefir-700.webp": 61036
+    },
+    "media": "c.media({ nom: 'recette-kefir', alt: \"Kéfir de fruits en bouteilles\", cadrage: '50% 29%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "recette-chataignes": {
+    "nom": "recette-chataignes",
+    "source": "recu/prepare/creme-chataignes-photo.jpg",
+    "role": "vignette",
+    "alt": "Crème de châtaignes et dattes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cdc6fc981440f8ea",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "51% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 863,
+      "height": 1079,
+      "source": [
+        863,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "recette-chataignes-400.webp",
+      "recette-chataignes-700.webp"
+    ],
+    "poids": {
+      "recette-chataignes-400.webp": 31588,
+      "recette-chataignes-700.webp": 91882
+    },
+    "media": "c.media({ nom: 'recette-chataignes', alt: \"Crème de châtaignes et dattes\", cadrage: '51% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "recette-choco-buche": {
+    "nom": "recette-choco-buche",
+    "source": "recu/prepare/choco-buche-printaniere-photo.jpg",
+    "role": "vignette",
+    "alt": "Choco-bûche printanière, tranche",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ef7014fc77bbdc8b",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "54% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 160,
+      "width": 854,
+      "height": 1068,
+      "source": [
+        854,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "recette-choco-buche-400.webp",
+      "recette-choco-buche-700.webp"
+    ],
+    "poids": {
+      "recette-choco-buche-400.webp": 20332,
+      "recette-choco-buche-700.webp": 45574
+    },
+    "media": "c.media({ nom: 'recette-choco-buche', alt: \"Choco-bûche printanière, tranche\", cadrage: '54% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "recette-lactofermentes": {
+    "nom": "recette-lactofermentes",
+    "source": "recu/prepare/legumes-lactogermentes-2-photo.jpg",
+    "role": "vignette",
+    "alt": "Bocaux de légumes lactofermentés",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ac4aeb725e6a32b1",
+    "ratio": "4:5",
+    "largeurs": [
+      400,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "50% 29%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 854,
+      "height": 1068,
+      "source": [
+        854,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "recette-lactofermentes-400.webp",
+      "recette-lactofermentes-700.webp"
+    ],
+    "poids": {
+      "recette-lactofermentes-400.webp": 28960,
+      "recette-lactofermentes-700.webp": 62510
+    },
+    "media": "c.media({ nom: 'recette-lactofermentes', alt: \"Bocaux de légumes lactofermentés\", cadrage: '50% 29%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "carte-choco-buche": {
+    "nom": "carte-choco-buche",
+    "source": "recu/site/naturomana-recu/choco-buche-printaniere.jpg",
+    "role": "galerie",
+    "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "368808ebdc5614a1",
+    "ratio": "1747:1240",
+    "largeurs": [
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 32%",
+    "sujet": {
+      "x": 0,
+      "y": 5.2,
+      "l": 99.6,
+      "h": 77.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1747,
+      "height": 1240,
+      "source": [
+        1747,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-choco-buche-960.webp",
+      "carte-choco-buche-1600.webp"
+    ],
+    "poids": {
+      "carte-choco-buche-960.webp": 71174,
+      "carte-choco-buche-1600.webp": 137918
+    },
+    "media": "c.media({ nom: 'carte-choco-buche', alt: \"Carte recette de Naturo Mana : ingrédients et étapes\", cadrage: '53% 32%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1747 / 1240' })"
+  },
+  "carte-chataignes": {
+    "nom": "carte-chataignes",
+    "source": "recu/site/naturomana-recu/creme-chataignes.png",
+    "role": "galerie",
+    "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "85e1fbe4ef35371b",
+    "ratio": "1747:1240",
+    "largeurs": [
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 38%",
+    "sujet": {
+      "x": 13.2,
+      "y": 10.3,
+      "l": 66.2,
+      "h": 58.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1747,
+      "height": 1240,
+      "source": [
+        1747,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-chataignes-960.webp",
+      "carte-chataignes-1600.webp"
+    ],
+    "poids": {
+      "carte-chataignes-960.webp": 73964,
+      "carte-chataignes-1600.webp": 170062
+    },
+    "media": "c.media({ nom: 'carte-chataignes', alt: \"Carte recette de Naturo Mana : ingrédients et étapes\", cadrage: '47% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1747 / 1240' })"
+  },
+  "carte-amande-vanille": {
+    "nom": "carte-amande-vanille",
+    "source": "recu/site/naturomana-recu/dessert-amande-vanille.png",
+    "role": "galerie",
+    "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f025a734c98a482d",
+    "ratio": "1747:1240",
+    "largeurs": [
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 4.4,
+      "y": 10.3,
+      "l": 80.9,
+      "h": 70.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1747,
+      "height": 1240,
+      "source": [
+        1747,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-amande-vanille-960.webp",
+      "carte-amande-vanille-1600.webp"
+    ],
+    "poids": {
+      "carte-amande-vanille-960.webp": 83210,
+      "carte-amande-vanille-1600.webp": 174678
+    },
+    "media": "c.media({ nom: 'carte-amande-vanille', alt: \"Carte recette de Naturo Mana : ingrédients et étapes\", cadrage: '50% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1747 / 1240' })"
+  },
+  "carte-guacamole": {
+    "nom": "carte-guacamole",
+    "source": "recu/site/naturomana-recu/guacamole.jpg",
+    "role": "galerie",
+    "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "faa927f3107f72be",
+    "ratio": "1747:1240",
+    "largeurs": [
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 7.2,
+      "l": 95.2,
+      "h": 77.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1747,
+      "height": 1240,
+      "source": [
+        1747,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-guacamole-960.webp",
+      "carte-guacamole-1600.webp"
+    ],
+    "poids": {
+      "carte-guacamole-960.webp": 86728,
+      "carte-guacamole-1600.webp": 175408
+    },
+    "media": "c.media({ nom: 'carte-guacamole', alt: \"Carte recette de Naturo Mana : ingrédients et étapes\", cadrage: '57% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1747 / 1240' })"
+  },
+  "carte-kefir": {
+    "nom": "carte-kefir",
+    "source": "recu/site/naturomana-recu/kefir-fruits.jpg",
+    "role": "galerie",
+    "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3c861dee15bb2dab",
+    "ratio": "1747:1240",
+    "largeurs": [
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 40%",
+    "sujet": {
+      "x": 11.8,
+      "y": 4.4,
+      "l": 72.1,
+      "h": 73.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1747,
+      "height": 1240,
+      "source": [
+        1747,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-kefir-960.webp",
+      "carte-kefir-1600.webp"
+    ],
+    "poids": {
+      "carte-kefir-960.webp": 77012,
+      "carte-kefir-1600.webp": 155582
+    },
+    "media": "c.media({ nom: 'carte-kefir', alt: \"Carte recette de Naturo Mana : ingrédients et étapes\", cadrage: '55% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1747 / 1240' })"
+  },
+  "carte-lactofermentes": {
+    "nom": "carte-lactofermentes",
+    "source": "recu/site/naturomana-recu/legumes-lactogermentes-2.jpg",
+    "role": "galerie",
+    "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e689218a759d88e4",
+    "ratio": "1747:1240",
+    "largeurs": [
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 31%",
+    "sujet": {
+      "x": 17.6,
+      "y": 2.9,
+      "l": 66.2,
+      "h": 69.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1747,
+      "height": 1240,
+      "source": [
+        1747,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-lactofermentes-960.webp",
+      "carte-lactofermentes-1600.webp"
+    ],
+    "poids": {
+      "carte-lactofermentes-960.webp": 99822,
+      "carte-lactofermentes-1600.webp": 191694
+    },
+    "media": "c.media({ nom: 'carte-lactofermentes', alt: \"Carte recette de Naturo Mana : ingrédients et étapes\", cadrage: '55% 31%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1747 / 1240' })"
+  },
+  "carte-choco-poire": {
+    "nom": "carte-choco-poire",
+    "source": "recu/site/naturomana-recu/choco-poire-vapeur.jpg",
+    "role": "galerie",
+    "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "592b8eceb5100360",
+    "ratio": "1747:1240",
+    "largeurs": [
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 23%",
+    "sujet": {
+      "x": 22.1,
+      "y": 7.4,
+      "l": 58.8,
+      "h": 30.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1747,
+      "height": 1240,
+      "source": [
+        1747,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-choco-poire-960.webp",
+      "carte-choco-poire-1600.webp"
+    ],
+    "poids": {
+      "carte-choco-poire-960.webp": 80408,
+      "carte-choco-poire-1600.webp": 158674
+    },
+    "media": "c.media({ nom: 'carte-choco-poire', alt: \"Carte recette de Naturo Mana : ingrédients et étapes\", cadrage: '54% 23%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1747 / 1240' })"
+  },
+  "carte-soupe-crue": {
+    "nom": "carte-soupe-crue",
+    "source": "recu/site/naturomana-recu/soupe-crue-soir.jpg",
+    "role": "galerie",
+    "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "caefc462d2fe55e8",
+    "ratio": "1747:1240",
+    "largeurs": [
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 33%",
+    "sujet": {
+      "x": 19.1,
+      "y": 8.8,
+      "l": 60.3,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1747,
+      "height": 1240,
+      "source": [
+        1747,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-soupe-crue-960.webp",
+      "carte-soupe-crue-1600.webp"
+    ],
+    "poids": {
+      "carte-soupe-crue-960.webp": 73244,
+      "carte-soupe-crue-1600.webp": 142448
+    },
+    "media": "c.media({ nom: 'carte-soupe-crue', alt: \"Carte recette de Naturo Mana : ingrédients et étapes\", cadrage: '52% 33%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1747 / 1240' })"
+  },
+  "carte-lait-or": {
+    "nom": "carte-lait-or",
+    "source": "recu/site/naturomana-recu/lait-or.jpg",
+    "role": "galerie",
+    "alt": "Carte recette de Naturo Mana : ingrédients et étapes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a283720eadc9de0f",
+    "ratio": "1747:1240",
+    "largeurs": [
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 37%",
+    "sujet": {
+      "x": 19.1,
+      "y": 4.4,
+      "l": 64.7,
+      "h": 67.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1747,
+      "height": 1240,
+      "source": [
+        1747,
+        1240
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-lait-or-960.webp",
+      "carte-lait-or-1600.webp"
+    ],
+    "poids": {
+      "carte-lait-or-960.webp": 78558,
+      "carte-lait-or-1600.webp": 170382
+    },
+    "media": "c.media({ nom: 'carte-lait-or', alt: \"Carte recette de Naturo Mana : ingrédients et étapes\", cadrage: '56% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1747 / 1240' })"
+  },
+  "grok/accueil-infusion": {
+    "nom": "grok/accueil-infusion",
+    "source": "recu/grok/accueil-infusion.jpg",
+    "role": "carte-service",
+    "alt": "Théière en verre d'infusion de fenouil et de menthe",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a1d10444c5bc3f56",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1000
+    ],
+    "mobile": null,
+    "cadrage": "49% 68%",
+    "sujet": {
+      "x": 4.5,
+      "y": 43.7,
+      "l": 90.9,
+      "h": 56.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.84,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 288,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/accueil-infusion-480.webp",
+      "grok/accueil-infusion-800.webp",
+      "grok/accueil-infusion-1000.webp"
+    ],
+    "poids": {
+      "grok/accueil-infusion-480.webp": 38240,
+      "grok/accueil-infusion-800.webp": 83472,
+      "grok/accueil-infusion-1000.webp": 111678
+    },
+    "media": "c.media({ nom: 'grok/accueil-infusion', alt: \"Théière en verre d'infusion de fenouil et de menthe\", cadrage: '49% 68%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/accueil-assiette": {
+    "nom": "grok/accueil-assiette",
+    "source": "recu/grok/accueil-assiette.jpg",
+    "role": "carte-service",
+    "alt": "Bol coloré de légumes vapeur, quinoa, avocat et herbes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "1e1aa7c82b264f84",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1000
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 92,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/accueil-assiette-480.webp",
+      "grok/accueil-assiette-800.webp",
+      "grok/accueil-assiette-1000.webp"
+    ],
+    "poids": {
+      "grok/accueil-assiette-480.webp": 78492,
+      "grok/accueil-assiette-800.webp": 205072,
+      "grok/accueil-assiette-1000.webp": 281588
+    },
+    "media": "c.media({ nom: 'grok/accueil-assiette', alt: \"Bol coloré de légumes vapeur, quinoa, avocat et herbes\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/accueil-foret": {
+    "nom": "grok/accueil-foret",
+    "source": "recu/grok/accueil-foret.jpg",
+    "role": "section-fond",
+    "alt": "Vallée boisée et crête calcaire au lever du jour",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "4ef9880b9ef5dec4",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 42%"
+    },
+    "cadrage": "49% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-foret-640.webp",
+      "grok/accueil-foret-1280.webp",
+      "grok/accueil-foret-1920.webp",
+      "grok/accueil-foret-mobile-640.webp",
+      "grok/accueil-foret-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-foret-640.webp": 38778,
+      "grok/accueil-foret-1280.webp": 136762,
+      "grok/accueil-foret-1920.webp": 225408,
+      "grok/accueil-foret-mobile-640.webp": 111240,
+      "grok/accueil-foret-mobile-1080.webp": 250768
+    },
+    "media": "c.media({ nom: 'grok/accueil-foret', alt: \"Vallée boisée et crête calcaire au lever du jour\", cadrage: '49% 47%', cadrageMobile: '48% 42%', sizes: '100vw' })"
+  },
+  "grok/digestif-ouverture": {
+    "nom": "grok/digestif-ouverture",
+    "source": "recu/grok/digestif-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Bocaux de légumes lactofermentés à contre-jour",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "e74f5e4f99eb3546",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "61% 73%"
+    },
+    "cadrage": "72% 55%",
+    "sujet": {
+      "x": 34.4,
+      "y": 44.4,
+      "l": 62.5,
+      "h": 44.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.77,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/digestif-ouverture-640.webp",
+      "grok/digestif-ouverture-1280.webp",
+      "grok/digestif-ouverture-1920.webp",
+      "grok/digestif-ouverture-mobile-640.webp",
+      "grok/digestif-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/digestif-ouverture-640.webp": 25962,
+      "grok/digestif-ouverture-1280.webp": 78562,
+      "grok/digestif-ouverture-1920.webp": 130516,
+      "grok/digestif-ouverture-mobile-640.webp": 58822,
+      "grok/digestif-ouverture-mobile-1080.webp": 119498
+    },
+    "media": "c.media({ nom: 'grok/digestif-ouverture', alt: \"Bocaux de légumes lactofermentés à contre-jour\", cadrage: '72% 55%', cadrageMobile: '61% 73%', sizes: '100vw', priorite: true })"
+  },
+  "grok/digestif-kefir": {
+    "nom": "grok/digestif-kefir",
+    "source": "recu/grok/digestif-kefir.jpg",
+    "role": "carte-service",
+    "alt": "Grains de kéfir de fruits dans un bocal, à contre-jour",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "03e41af9010c42dc",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "57% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 6.3,
+      "l": 100,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1408,
+      "height": 1408,
+      "source": [
+        1408,
+        1408
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/digestif-kefir-480.webp",
+      "grok/digestif-kefir-784.webp"
+    ],
+    "poids": {
+      "grok/digestif-kefir-480.webp": 33058,
+      "grok/digestif-kefir-784.webp": 75276
+    },
+    "media": "c.media({ nom: 'grok/digestif-kefir', alt: \"Grains de kéfir de fruits dans un bocal, à contre-jour\", cadrage: '57% 57%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '1 / 1' })"
+  },
+  "grok/alimentation-ouverture": {
+    "nom": "grok/alimentation-ouverture",
+    "source": "recu/grok/alimentation-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Bol de lait d'or au curcuma, cannelle et dattes sur du lin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c4eceefef22f09a7",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "46% 46%"
+    },
+    "cadrage": "66% 42%",
+    "sujet": {
+      "x": 50,
+      "y": 12.4,
+      "l": 40.6,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 185,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/alimentation-ouverture-640.webp",
+      "grok/alimentation-ouverture-1280.webp",
+      "grok/alimentation-ouverture-1920.webp",
+      "grok/alimentation-ouverture-mobile-640.webp",
+      "grok/alimentation-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/alimentation-ouverture-640.webp": 27392,
+      "grok/alimentation-ouverture-1280.webp": 103676,
+      "grok/alimentation-ouverture-1920.webp": 173952,
+      "grok/alimentation-ouverture-mobile-640.webp": 81644,
+      "grok/alimentation-ouverture-mobile-1080.webp": 172900
+    },
+    "media": "c.media({ nom: 'grok/alimentation-ouverture', alt: \"Bol de lait d'or au curcuma, cannelle et dattes sur du lin\", cadrage: '66% 42%', cadrageMobile: '46% 46%', sizes: '100vw', priorite: true })"
+  },
+  "grok/alimentation-groupe": {
+    "nom": "grok/alimentation-groupe",
+    "source": "recu/grok/alimentation-groupe.jpg",
+    "role": "carte-service",
+    "alt": "Coussins en cercle dans une salle lumineuse, une théière au centre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "e79a0b1143b4b0d8",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "55% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/alimentation-groupe-480.webp",
+      "grok/alimentation-groupe-640.webp",
+      "grok/alimentation-groupe-1168.webp"
+    ],
+    "poids": {
+      "grok/alimentation-groupe-480.webp": 27976,
+      "grok/alimentation-groupe-640.webp": 44584,
+      "grok/alimentation-groupe-1168.webp": 109052
+    },
+    "media": "c.media({ nom: 'grok/alimentation-groupe', alt: \"Coussins en cercle dans une salle lumineuse, une théière au centre\", cadrage: '55% 47%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/cuisine-ouverture": {
+    "nom": "grok/cuisine-ouverture",
+    "source": "recu/grok/cuisine-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Panier vapeur ouvert, légumes colorés et vapeur douce",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1a5e9e2dac1f6a1d",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "53% 60%"
+    },
+    "cadrage": "40% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/cuisine-ouverture-640.webp",
+      "grok/cuisine-ouverture-1280.webp",
+      "grok/cuisine-ouverture-1920.webp",
+      "grok/cuisine-ouverture-mobile-640.webp",
+      "grok/cuisine-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/cuisine-ouverture-640.webp": 32412,
+      "grok/cuisine-ouverture-1280.webp": 90754,
+      "grok/cuisine-ouverture-1920.webp": 151108,
+      "grok/cuisine-ouverture-mobile-640.webp": 61316,
+      "grok/cuisine-ouverture-mobile-1080.webp": 122842
+    },
+    "media": "c.media({ nom: 'grok/cuisine-ouverture', alt: \"Panier vapeur ouvert, légumes colorés et vapeur douce\", cadrage: '40% 55%', cadrageMobile: '53% 60%', sizes: '100vw', priorite: true })"
+  },
+  "grok/cuisine-atelier": {
+    "nom": "grok/cuisine-atelier",
+    "source": "recu/grok/cuisine-atelier.jpg",
+    "role": "carte-service",
+    "alt": "Table d'atelier de cuisine : planches, légumes coupés, épices",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "3525dfebad0187ae",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cuisine-atelier-480.webp",
+      "grok/cuisine-atelier-640.webp",
+      "grok/cuisine-atelier-1168.webp"
+    ],
+    "poids": {
+      "grok/cuisine-atelier-480.webp": 46290,
+      "grok/cuisine-atelier-640.webp": 79398,
+      "grok/cuisine-atelier-1168.webp": 234792
+    },
+    "media": "c.media({ nom: 'grok/cuisine-atelier', alt: \"Table d'atelier de cuisine : planches, légumes coupés, épices\", cadrage: '47% 47%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/sejour-gite": {
+    "nom": "grok/sejour-gite",
+    "source": "recu/grok/sejour-gite.jpg",
+    "role": "carte-service",
+    "alt": "Terrasse en bois au lever du soleil, tapis roulés et théière",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "828624d55fa2d110",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "51% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/sejour-gite-480.webp",
+      "grok/sejour-gite-640.webp",
+      "grok/sejour-gite-1168.webp"
+    ],
+    "poids": {
+      "grok/sejour-gite-480.webp": 38772,
+      "grok/sejour-gite-640.webp": 64908,
+      "grok/sejour-gite-1168.webp": 176066
+    },
+    "media": "c.media({ nom: 'grok/sejour-gite', alt: \"Terrasse en bois au lever du soleil, tapis roulés et théière\", cadrage: '51% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/rdv-ouverture": {
+    "nom": "grok/rdv-ouverture",
+    "source": "recu/grok/rdv-ouverture.jpg",
+    "role": "carte-service",
+    "alt": "Tasse d'infusion et carnet vierge près d'une fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "591c1cee5e5b8acb",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1000
+    ],
+    "mobile": null,
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 127,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/rdv-ouverture-480.webp",
+      "grok/rdv-ouverture-800.webp",
+      "grok/rdv-ouverture-1000.webp"
+    ],
+    "poids": {
+      "grok/rdv-ouverture-480.webp": 39716,
+      "grok/rdv-ouverture-800.webp": 87916,
+      "grok/rdv-ouverture-1000.webp": 121366
+    },
+    "media": "c.media({ nom: 'grok/rdv-ouverture', alt: \"Tasse d'infusion et carnet vierge près d'une fenêtre\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Assiette vide et un brin de menthe sur une nappe jaune",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "36a2c639a6351ae1",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "55% 50%",
+    "sujet": {
+      "x": 46.9,
+      "y": 0,
+      "l": 53.1,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1600.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 32110,
+      "grok/page-404-1280.webp": 152112,
+      "grok/page-404-1600.webp": 233208,
+      "grok/page-404-mobile-640.webp": 91274
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Assiette vide et un brin de menthe sur une nappe jaune\", cadrage: '55% 50%', cadrageMobile: '50% 50%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

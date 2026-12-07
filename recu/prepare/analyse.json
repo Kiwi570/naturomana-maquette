@@ -1,0 +1,632 @@
+{
+  "dossier": "/home/claude/naturomana-maquette/recu/prepare",
+  "date": "2026-12-07T14:54:51.216Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "choco-buche-printaniere-photo.jpg",
+      "nom": "choco-buche-printaniere-photo",
+      "drapeau": null,
+      "largeur": 854,
+      "hauteur": 1240,
+      "ratio": "0.69",
+      "ratio_valeur": 0.689,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 151808,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 9.4,
+        "l": 100,
+        "h": 90.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        56
+      ],
+      "cadrage_css": "54% 56%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 16.7,
+        "bruit": 0.71,
+        "compression": 1.34,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "54b32313850208e0",
+      "drapeaux": []
+    },
+    {
+      "fichier": "choco-poire-vapeur-photo.jpg",
+      "nom": "choco-poire-vapeur-photo",
+      "drapeau": null,
+      "largeur": 854,
+      "hauteur": 1240,
+      "ratio": "0.69",
+      "ratio_valeur": 0.689,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 172497,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        49
+      ],
+      "cadrage_css": "49% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "droite",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 29.8,
+        "bruit": 0.91,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "e3c39b974eae2f1f",
+      "drapeaux": []
+    },
+    {
+      "fichier": "creme-chataignes-photo.jpg",
+      "nom": "creme-chataignes-photo",
+      "drapeau": null,
+      "largeur": 863,
+      "hauteur": 1240,
+      "ratio": "0.7",
+      "ratio_valeur": 0.696,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 351057,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 95.7,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        42
+      ],
+      "cadrage_css": "51% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 43.1,
+        "bruit": 1.95,
+        "compression": 1.07,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "471c7c43a1248d6b",
+      "drapeaux": []
+    },
+    {
+      "fichier": "dessert-amande-vanille-photo.jpg",
+      "nom": "dessert-amande-vanille-photo",
+      "drapeau": null,
+      "largeur": 863,
+      "hauteur": 1240,
+      "ratio": "0.7",
+      "ratio_valeur": 0.696,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 348912,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 18.8,
+        "l": 95.7,
+        "h": 71.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        51
+      ],
+      "cadrage_css": "49% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 39.2,
+        "bruit": 1.64,
+        "compression": 1.06,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0d078fcc30f44d1f",
+      "drapeaux": []
+    },
+    {
+      "fichier": "guacamole-photo.jpg",
+      "nom": "guacamole-photo",
+      "drapeau": null,
+      "largeur": 920,
+      "hauteur": 1240,
+      "ratio": "3:4",
+      "ratio_valeur": 0.742,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 243820,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        60
+      ],
+      "cadrage_css": "49% 60%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 40,
+        "bruit": 1.19,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0ecd6379d3d96969",
+      "drapeaux": []
+    },
+    {
+      "fichier": "kefir-fruits-photo.jpg",
+      "nom": "kefir-fruits-photo",
+      "drapeau": null,
+      "largeur": 854,
+      "hauteur": 1240,
+      "ratio": "0.69",
+      "ratio_valeur": 0.689,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 213160,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 12.5,
+        "l": 100,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        57
+      ],
+      "cadrage_css": "49% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 51.6,
+        "bruit": 0.96,
+        "compression": 1.23,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0e1c1c1f31cd4d37",
+      "drapeaux": []
+    },
+    {
+      "fichier": "lait-or-photo.jpg",
+      "nom": "lait-or-photo",
+      "drapeau": null,
+      "largeur": 854,
+      "hauteur": 1240,
+      "ratio": "0.69",
+      "ratio_valeur": 0.689,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 241260,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        51
+      ],
+      "cadrage_css": "46% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 55.2,
+        "bruit": 1.39,
+        "compression": 1.15,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "6060704d4c4d5571",
+      "drapeaux": []
+    },
+    {
+      "fichier": "legumes-lactogermentes-2-photo.jpg",
+      "nom": "legumes-lactogermentes-2-photo",
+      "drapeau": null,
+      "largeur": 854,
+      "hauteur": 1240,
+      "ratio": "0.69",
+      "ratio_valeur": 0.689,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 198681,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        43
+      ],
+      "cadrage_css": "45% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 27.8,
+        "bruit": 0.81,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "b272b3f30c3fd96e",
+      "drapeaux": []
+    },
+    {
+      "fichier": "logo-transparent.png",
+      "nom": "logo-transparent",
+      "drapeau": null,
+      "largeur": 1229,
+      "hauteur": 634,
+      "ratio": "1.94",
+      "ratio_valeur": 1.938,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 234258,
+      "transparence": true,
+      "sujet": {
+        "x": 3.1,
+        "y": 11.8,
+        "l": 90.6,
+        "h": 82.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        45
+      ],
+      "cadrage_css": "49% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 30,
+        "bruit": 0.22,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "4c4d8d8d4d0c718d",
+      "drapeaux": []
+    },
+    {
+      "fichier": "soupe-crue-soir-photo.jpg",
+      "nom": "soupe-crue-soir-photo",
+      "drapeau": null,
+      "largeur": 854,
+      "hauteur": 1240,
+      "ratio": "0.69",
+      "ratio_valeur": 0.689,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 209561,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        31
+      ],
+      "cadrage_css": "50% 31%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 17.8,
+        "bruit": 0.99,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "e81f4f46e6f82106",
+      "drapeaux": []
+    }
+  ]
+}

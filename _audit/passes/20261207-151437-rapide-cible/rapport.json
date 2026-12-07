@@ -1,0 +1,695 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/accueil-infusion (4/5, faible, 43 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "a.chemin:nth-of-type(1) > figure.media.chemin-media > picture > img « Théière en verre d'infusion de fenouil et de menth »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/accueil-assiette (4/5, faible, 43 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "a.chemin:nth-of-type(2) > figure.media.chemin-media > picture > img « Bol coloré de légumes vapeur, quinoa, avocat et he »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/accueil-foret (4/5, faible, 100 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#sejours > figure.media.sejours-fond > picture > img « Vallée boisée et crête calcaire au lever du jour »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/accueil-infusion (4/5, faible, 33 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "a.chemin:nth-of-type(1) > figure.media.chemin-media > picture > img « Théière en verre d'infusion de fenouil et de menth »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/accueil-assiette (4/5, faible, 33 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "a.chemin:nth-of-type(2) > figure.media.chemin-media > picture > img « Bol coloré de légumes vapeur, quinoa, avocat et he »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.hero-texte:nth-of-type(1) > div.hero-actions > p.hero-info « Lundi et mercredi · cabinet et visio · bilan 1 h,  »",
+      "lieux": [
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.hero-texte:nth-of-type(1) > div.hero-actions > a.bouton « Prendre rendez-vous »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.introuvable-texte > p.introuvable-actions:nth-of-type(3) > a.bouton:nth-of-type(1) « Revenir à l'accueil »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/page-404 (4/5, faible, 100 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.introuvable-media > picture > img « Assiette vide et un brin de menthe sur une nappe j »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/page-404 (4/5, faible, 99 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.introuvable-media > picture > img « Assiette vide et un brin de menthe sur une nappe j »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/alimentation-ouverture (4/5, faible, 54 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/alimentation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > picture > img « Bol de lait d'or au curcuma, cannelle et dattes su »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/alimentation-ouverture (4/5, faible, 61 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/alimentation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > picture > img « Bol de lait d'or au curcuma, cannelle et dattes su »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.cours-grille > div > p:nth-of-type(4) > a.lien-fleche « S'abonner à la lettre »",
+      "etape": "mesures",
+      "page": "/cuisine-et-sejours",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.cours-grille > div > p:nth-of-type(4) > strong « La prochaine session est annoncée par la lettre de »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/cuisine-atelier (4/5, faible, 30 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/cuisine-et-sejours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.cours-grille > figure.media.cours-media > picture > img « Table d'atelier de cuisine : planches, légumes cou »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ouv-texte > ul.grands-chiffres.ouv-anime > li:nth-of-type(2) > span.grand-chiffre:nth-of-type(1) « 5 jours »",
+      "etape": "mesures",
+      "page": "/cuisine-et-sejours",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.ouv-texte > ul.grands-chiffres.ouv-anime > li:nth-of-type(1) > span.grand-chiffre:nth-of-type(1) « 6 à 12 h »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/digestif-ouverture (4/5, faible, 43 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/troubles-digestifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > picture > img « Bocaux de légumes lactofermentés à contre-jour »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/digestif-kefir (4/5, faible, 41 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/troubles-digestifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.micro-grille > figure.media.micro-media > picture > img « Grains de kéfir de fruits dans un bocal, à contre- »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/digestif-ouverture (4/5, faible, 38 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/troubles-digestifs",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > picture > img « Bocaux de légumes lactofermentés à contre-jour »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/digestif-kefir (4/5, faible, 37 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/troubles-digestifs",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.micro-grille > figure.media.micro-media > picture > img « Grains de kéfir de fruits dans un bocal, à contre- »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "rendez-vous.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#fiche-ventre > p.fiche-voit.masque-ecran-tres-bas:nth-of-type(1) > span.fiche-etiquette « CE QU'ON REGARDE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chemins-grille:nth-of-type(2) > a.chemin:nth-of-type(1) > figure.media.chemin-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chemins-grille:nth-of-type(2) > a.chemin:nth-of-type(2) > figure.media.chemin-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#sejours > figure.media.sejours-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.hero-texte:nth-of-type(1) > div.hero-actions > p.hero-info « Lundi et mercredi · cabinet et visio · bilan 1 h,  »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.introuvable-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/alimentation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#travail « Ce qu'on travaille 01 Les pulsions et compulsions  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/alimentation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#formules « Seule, à votre rythme Thérapie de l'alimentation 1 »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/alimentation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#fin « Une première séance pour commencer ? Une heure pou »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/alimentation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/alimentation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#groupe > div.conteneur.groupe-grille > figure.media.groupe-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/cuisine-et-sejours",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#jeune « Jeûne et conscience de soi Jeûner ou suivre une mo »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/cuisine-et-sejours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/cuisine-et-sejours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#cours > div.conteneur.cours-grille > figure.media.cours-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/cuisine-et-sejours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sejour-grille > div.sejour-images:nth-of-type(2) > figure.media.sejour-gite:nth-of-type(2) > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#reserver « Votre rendez-vous en 4 étapes Séance, lieu, jour,  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#tarifs « Les tarifs Consultation de naturopathie 1 h · Au c »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/rendez-vous",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/troubles-digestifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#avancer « Comment on avance, pas à pas. 1 Le bilan 1 h, 70 € »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/troubles-digestifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#fin « Un ventre qui coince depuis longtemps ? Le premier »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/troubles-digestifs",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/troubles-digestifs",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#microbiote > div.conteneur.micro-grille > figure.media.micro-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (7.7 %), voir comparaisons/rechargement-cuisine-et-sejours-*.png",
+      "etape": "parcours",
+      "page": "/cuisine-et-sejours",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 5,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1,
+    "mesures": 36,
+    "films d’ouverture": 10,
+    "films de transition": 10,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 11,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 4,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 14,
+    "souris immobile": 1,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 6 étape(s) notée(s), 32 min de travail pour 65 min de budget, 6 min d’attente de l’utilisateur.",
+    "Journal : « aperçu de l'accueil en films (attente de la réponse notée à part) » 9 min pour 5 prévues.",
+    "Audit rapide : étapes lourdes sur /, /alimentation, /cuisine-et-sejours, /rendez-vous, /troubles-digestifs.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture / (1366×768) : 2890 ms depuis le premier octet",
+    "Ouverture /alimentation (1366×768) : 2676 ms depuis le premier octet",
+    "film de l'ouverture /alimentation 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /cuisine-et-sejours (1366×768) : 2760 ms depuis le premier octet",
+    "film de l'ouverture /cuisine-et-sejours 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /rendez-vous (1366×768) : 2742 ms depuis le premier octet",
+    "Ouverture /troubles-digestifs (1366×768) : 2744 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2868 ms depuis le premier octet",
+    "Ouverture /alimentation (390×844) : 2664 ms depuis le premier octet",
+    "Ouverture /cuisine-et-sejours (390×844) : 2787 ms depuis le premier octet",
+    "Ouverture /rendez-vous (390×844) : 2770 ms depuis le premier octet",
+    "Ouverture /troubles-digestifs (390×844) : 2753 ms depuis le premier octet",
+    "Bords de l’écran : 409 images d’intro, 8 de voile et 113 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Changements de hauteur /rendez-vous : aucun effet ScrollTrigger, rien à recalculer.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran / : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /alimentation : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /cuisine-et-sejours : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /rendez-vous : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /troubles-digestifs : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 1 % d'images lentes sur 423, tâche la plus longue 76 ms",
+    "Fluidité /alimentation 1366×768 (molette) : 0 % d'images lentes sur 236, tâche la plus longue 0 ms",
+    "Fluidité /cuisine-et-sejours 1366×768 (molette) : 0 % d'images lentes sur 293, tâche la plus longue 0 ms",
+    "Fluidité /rendez-vous 1366×768 (molette) : 0 % d'images lentes sur 238, tâche la plus longue 0 ms",
+    "Fluidité /troubles-digestifs 1366×768 (molette) : 0 % d'images lentes sur 180, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1436, tâche la plus longue 0 ms",
+    "Fluidité /alimentation 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms",
+    "Fluidité /cuisine-et-sejours 390×844 (doigt) : 0 % d'images lentes sur 1351, tâche la plus longue 0 ms",
+    "Fluidité /rendez-vous 390×844 (doigt) : 0 % d'images lentes sur 1350, tâche la plus longue 0 ms",
+    "Fluidité /troubles-digestifs 390×844 (doigt) : 0 % d'images lentes sur 1343, tâche la plus longue 0 ms",
+    "mouvement / 1366×768 : 8 section(s) sur 8 bougent au défilement",
+    "mouvement /alimentation 1366×768 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /cuisine-et-sejours 1366×768 : 5 section(s) sur 5 bougent au défilement",
+    "mouvement /rendez-vous 1366×768 : 4 section(s) sur 4 bougent au défilement",
+    "mouvement /troubles-digestifs 1366×768 : 5 section(s) sur 5 bougent au défilement",
+    "mouvement / 390×844 : 8 section(s) sur 8 bougent au défilement",
+    "mouvement /alimentation 390×844 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /cuisine-et-sejours 390×844 : 5 section(s) sur 5 bougent au défilement",
+    "mouvement /rendez-vous 390×844 : 4 section(s) sur 4 bougent au défilement",
+    "mouvement /troubles-digestifs 390×844 : 5 section(s) sur 5 bougent au défilement",
+    "Vitesse / : 0.62 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /alimentation : 0.44 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /cuisine-et-sejours : 0.45 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /rendez-vous : 0.48 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /troubles-digestifs : 0.40 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": []
+}

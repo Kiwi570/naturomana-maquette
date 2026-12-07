@@ -1,0 +1,42 @@
+favorites : /home/claude/naturomana-maquette/_suivi/favoris.jpg (4 sur 22 favorites dans la bibliothèque)
+1. vizrok-maquette  · 86/100 · clair et sombre alternés · même métier
+   Vêtements de sport : noir et vert néon, capitales, produits sur fond noir.
+   https://vizrok-maquette.vercel.app
+   Le moment : « Quatre disques, dix-huit pièces » · le geste · avance au défilement
+     Le visiteur charge la barre de musculation en défilant : chacun des quatre disques de fonte ouvre une collection. Il comprend le catalogue d'un coup d'œil : quatre collections, dix-huit pièces. Il peut ensuite ouvrir une pièce et l'ajouter au panier.
+     images moments/vizrok-maquette/collections-1.jpg, moments/vizrok-maquette/collections-2.jpg · vidéo medias/vizrok-maquette/collections-p720.mp4
+     accueil · ouverture : medias/vizrok-maquette/debut-p1440.jpg
+     accueil · produits : medias/vizrok-maquette/collections-p1440.jpg
+     page boutique · ouverture : medias/vizrok-maquette/boutique-debut-p1440.jpg
+     page nutrition · produits : medias/vizrok-maquette/nutrition-gamme-p1440.jpg
+2. ice-attitude-maquette  · 87/100 · sombre · activité proche, ambiance chaleureux
+   Survie en forêt : nuit de forêt et braise orange, feu WebGL qu'on attise, journée où le soleil tourne, équipe autour du feu.
+   https://ice-attitude-maquette.vercel.app
+   Le moment : « Le feu à attiser » · la matière vivante · répond à la main
+     Le visiteur maintient le clic pour attiser un feu de camp dans la forêt de nuit ; des braises suivent son pointeur. Il comprend que le stage commence par là : faire du feu, revenir à l'essentiel. Il peut ensuite descendre vers les formules ; le titre se consume en quittant l'écran.
+     images moments/ice-attitude-maquette/ouverture-1.jpg, moments/ice-attitude-maquette/ouverture-2.jpg · vidéo medias/ice-attitude-maquette/ouverture-p720.mp4
+     accueil · ouverture : medias/ice-attitude-maquette/ouverture-p1440.jpg
+     accueil · étapes : medias/ice-attitude-maquette/journee-p1440.jpg
+     page stage-survie · ouverture : medias/ice-attitude-maquette/stage-survie-ouverture-p1440.jpg
+     page team-building · manifeste : medias/ice-attitude-maquette/team-building-objectifs-p1440.jpg
+3. meteofr-maquette  · 83/100 · clair et sombre alternés
+   Météo : bleu ciel, données en grand, cartes et courbes.
+   https://meteofr-maquette.vercel.app
+   Le moment : « Les 24 prochaines heures » · le temps qui passe · défilement et main
+     Le visiteur fait passer vingt-quatre heures en défilant : le ciel va du jour à la nuit, et la courbe des températures se parcourt au doigt. Il comprend le temps qu'il fera heure par heure, sans lire un tableau. Il peut ensuite chercher sa commune ou voir les seize jours.
+     images moments/meteofr-maquette/heures-1.jpg, moments/meteofr-maquette/heures-2.jpg · vidéo medias/meteofr-maquette/heures-p720.mp4
+     accueil · ouverture : medias/meteofr-maquette/ciel-p1440.jpg
+     accueil · outil-interactif : medias/meteofr-maquette/heures-p1440.jpg
+     page commune · ouverture : medias/meteofr-maquette/commune-debut-p1440.jpg
+     page application · offre : medias/meteofr-maquette/application-fonctions-p1440.jpg
+4. exco-maquette  · 88/100 · clair et sombre alternés
+   Réseau d'experts-comptables : 215 pages dans un seul système, cabinets ouverts en direct, trouveur de 139 cabinets.
+   https://exco-maquette.vercel.app
+   Le moment : « Trouvez votre cabinet » · l'outil utile · répond à la main
+     Le visiteur cherche par ville ou code postal sur une carte de France où les 139 cabinets se relient à leur groupe par des lignes qui se tracent. Il comprend la taille du réseau, et quel cabinet est près de chez lui, ouvert ou non à cette heure. Il peut ensuite ouvrir la fiche de ce cabinet.
+     images moments/exco-maquette/cabinets-1.jpg, moments/exco-maquette/cabinets-2.jpg · vidéo medias/exco-maquette/cabinets-p720.mp4
+     accueil · ouverture : medias/exco-maquette/hero-p1440.jpg
+     accueil · carte : medias/exco-maquette/cabinets-p1440.jpg
+     page cabinets · ouverture : medias/exco-maquette/cabinets-ihero-p1440.jpg
+     page services/expertise-comptable · agenda : medias/exco-maquette/services-expertise-comptable-band-3-p1440.jpg
+Le niveau visé sur tout le site, pas un modèle : ni leur idée, ni leur mise en page, ni la forme de leur moment.

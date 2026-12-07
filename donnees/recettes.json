@@ -1,0 +1,11 @@
+[
+ { "id": "lait-or", "nom": "Lait d'or", "image": "recette-lait-or", "carte": "carte-lait-or" },
+ { "id": "soupe-crue", "nom": "Soupe crue du soir", "image": "recette-soupe-crue", "carte": "carte-soupe-crue" },
+ { "id": "choco-poire", "nom": "Choco-poire vapeur", "image": "recette-choco-poire", "carte": "carte-choco-poire" },
+ { "id": "lactofermentes", "nom": "Légumes lactofermentés", "image": "recette-lactofermentes", "carte": "carte-lactofermentes" },
+ { "id": "kefir", "nom": "Kéfir de fruits", "image": "recette-kefir", "carte": "carte-kefir" },
+ { "id": "guacamole", "nom": "Guacamole", "image": "recette-guacamole", "carte": "carte-guacamole" },
+ { "id": "amande-vanille", "nom": "Dessert amande-vanille", "image": "recette-amande-vanille", "carte": "carte-amande-vanille" },
+ { "id": "chataignes", "nom": "Crème de châtaignes", "image": "recette-chataignes", "carte": "carte-chataignes" },
+ { "id": "choco-buche", "nom": "Choco-bûche printanière", "image": "recette-choco-buche", "carte": "carte-choco-buche" }
+]

@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Naturomana · Peggy Vinay, naturopathe",
+  "url": "https://naturomana-maquette.vercel.app/",
+  "telephone": "+33625713607",
+  "email": "peggy.vinay@naturomana.fr",
+  "address": { "@type": "PostalAddress", "streetAddress": "Village de santé, 2A place du Caducée", "postalCode": "26300", "addressLocality": "Chatuzange-le-Goubet", "addressCountry": "FR" },
+  "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday"] }],
+  "description": { "fr": "Naturopathie, nutrition, psychonutrition et troubles digestifs, au cabinet à Chatuzange-le-Goubet et en visio." }
+}

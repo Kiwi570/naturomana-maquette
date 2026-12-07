@@ -1,0 +1,18 @@
+… mesures
+  17/234
+  42/234
+  71/234
+  94/234
+  123/234
+  145/234
+  168/234
+  197/234
+  220/234
+  fait en 286 s
+… mesures:balayage
+  fait en 47 s
+… ecran
+  fait en 14 s
+
+Échecs : 0 · À regarder : 8 · Non lancé : 0
+Rapport : /home/claude/naturomana-maquette/_audit/rapport/rapport.md (passe 20261207-155817-complet-partiel)

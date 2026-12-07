@@ -1,0 +1,26 @@
+{
+  "siteActuel": "www.naturomana.fr",
+  "pagesTypes": [
+    "/",
+    "/troubles-digestifs",
+    "/alimentation",
+    "/cuisine-et-sejours",
+    "/rendez-vous"
+  ],
+  "effets": [
+    "lotus-eclot",
+    "lotus-respire",
+    "fiche-qui-s-ecrit",
+    "fil-ventre-tete",
+    "recettes-qui-tombent",
+    "vapeur-douce",
+    "profil-randonnee",
+    "devise-quatre-temps",
+    "respiration",
+    "tube-digestif",
+    "groupe-huit-seances",
+    "assiettes-qui-glissent",
+    "journee-type",
+    "onde-carte"
+  ]
+}
