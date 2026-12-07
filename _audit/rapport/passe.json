@@ -1,15 +1,22 @@
 {
- "id": "20261207-155817-complet-partiel",
- "date": "2026-12-07T16:04:04.772Z",
+ "id": "20261207-160536-complet-partiel",
+ "date": "2026-12-07T16:20:33.061Z",
  "niveau": "complet",
  "pages": "toutes",
  "etapes": [
-  "mesures",
-  "ecran"
+  "fichiers",
+  "ouverture",
+  "films",
+  "bords",
+  "parcours",
+  "fluidite",
+  "mouvement",
+  "vitesse",
+  "captures"
  ],
  "version": "1",
  "echecs": 0,
- "aRegarder": 8,
+ "aRegarder": 2,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

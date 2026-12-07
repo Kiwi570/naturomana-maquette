@@ -80,6 +80,12 @@
           "budget": 5,
           "debut": "2026-12-07T17:05:30+01:00",
           "fin": "2026-12-07T17:12:00+01:00"
+        },
+        {
+          "etape": "audit complet de la version validée (étapes non encore passées au niveau complet)",
+          "budget": 0,
+          "debut": "2026-12-07T17:05:36+01:00",
+          "fin": "2026-12-07T17:20:30+01:00"
         }
       ],
       "attentes": [
@@ -117,8 +123,8 @@
       "audit": {
         "niveau": "standard + passe des formats",
         "echecsPremierPassage": 8,
-        "passes": 4,
-        "minutesDePasses": 57,
+        "passes": 5,
+        "minutesDePasses": 72,
         "relances": 2,
         "corrections": [
           "premier écran sur 320×568 (portrait plus petit, surtitre masqué)",
@@ -133,7 +139,7 @@
         ]
       },
       "effetsRetires": [],
-      "notes": "Tarifs : ceux de la page de réservation (choix de l'utilisateur)."
+      "notes": "Tarifs : ceux de la page de réservation (choix de l'utilisateur). Version validée par l'utilisateur le 7 décembre à 17 h 05 ; note wouhaou pas encore donnée (pas encore vue en ligne)."
     }
   ]
 }

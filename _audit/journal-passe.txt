@@ -1,18 +1,29 @@
-… mesures
-  17/234
-  42/234
-  71/234
-  94/234
-  123/234
-  145/234
-  168/234
-  197/234
-  220/234
-  fait en 286 s
-… mesures:balayage
-  fait en 47 s
-… ecran
-  fait en 14 s
+… fichiers
+  fait en 0 s
+… ouverture
+  fait en 34 s
+… films
+  fait en 138 s
+… bords
+  fait en 63 s
+… parcours:intro
+  fait en 62 s
+… parcours:menu
+  fait en 5 s
+… parcours:liens
+  fait en 117 s
+… parcours:hauteur
+  fait en 39 s
+… parcours:projet
+  fait en 0 s
+… fluidite
+  fait en 180 s
+… mouvement
+  fait en 96 s
+… vitesse
+  fait en 20 s
+… captures
+  fait en 142 s
 
-Échecs : 0 · À regarder : 8 · Non lancé : 0
-Rapport : /home/claude/naturomana-maquette/_audit/rapport/rapport.md (passe 20261207-155817-complet-partiel)
+Échecs : 0 · À regarder : 2 · Non lancé : 0
+Rapport : /home/claude/naturomana-maquette/_audit/rapport/rapport.md (passe 20261207-160536-complet-partiel)
